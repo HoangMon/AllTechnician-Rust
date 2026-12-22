@@ -1,0 +1,15 @@
+{
+  "appTitle": "AllTechnician",
+  "brandBadge": "OPEN SOURCE",
+  "heroTitle": "All",
+  "heroAccent": "Technician",
+  "heroSubtitle": "Cài lại Windows sạch trực tiếp từ ổ cứng chuẩn WinToHDD · Tự động Backup Driver · Chèn autounattend.xml · Cài phần mềm",
+  "presetName": "Mặc định chuẩn AllTechnician",
+  "defaultDownloadFolder": "AllTechnician_ISO_Downloads",
+  "defaultStagingFolderName": "AllTechnician_BFOS",
+  "defaultDryRunMode": true,
+  "author": "Tuấn Minh",
+  "github": "https://github.com/HoangMon",
+  "hotline": "0336259175",
+  "email": "Pigger0512@gmail.com"
+}

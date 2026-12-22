@@ -1,0 +1,917 @@
+[
+    {
+        "id":  "chrome",
+        "name":  "Google Chrome",
+        "category":  "Trình Duyệt Web (Web Browsers)",
+        "description":  "Trình duyệt phổ biến nhất thế giới",
+        "installMethod":  "winget",
+        "wingetId":  "Google.Chrome",
+        "directUrl":  "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
+        "silentArgs":  "/qn",
+        "detectKeywords":  [
+                               "Google Chrome"
+                           ],
+        "combos":  [
+                       "office",
+                       "dev",
+                       "media",
+                       "essential"
+                   ],
+        "isSelected":  true,
+        "isDefaultPreset":  true,
+        "categoryEn":  "Web Browsers",
+        "descriptionEn":  "World\u0027s most popular web browser"
+    },
+    {
+        "id":  "coccoc",
+        "name":  "Cốc Cốc",
+        "category":  "Trình Duyệt Web (Web Browsers)",
+        "description":  "Trình duyệt tối ưu cho người Việt (tải video, chặn QC)",
+        "installMethod":  "winget",
+        "wingetId":  "CocCoc.CocCoc",
+        "directUrl":  "https://files.coccoc.com/browser/coccoc_standalone_vi.exe",
+        "silentArgs":  "/silent /install",
+        "detectKeywords":  [
+                               "Cốc Cốc",
+                               "CocCoc"
+                           ],
+        "combos":  [
+                       "office"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Web Browsers",
+        "descriptionEn":  "Vietnamese-optimized browser with video downloader \u0026 ad blocker"
+    },
+    {
+        "id":  "firefox",
+        "name":  "Mozilla Firefox",
+        "category":  "Trình Duyệt Web (Web Browsers)",
+        "description":  "Trình duyệt nguồn mở, bảo mật cao",
+        "installMethod":  "winget",
+        "wingetId":  "Mozilla.Firefox",
+        "directUrl":  "https://download.mozilla.org/?product=firefox-latest-ssl\u0026os=win64\u0026lang=en-US",
+        "silentArgs":  "/S",
+        "detectKeywords":  [
+                               "Mozilla Firefox"
+                           ],
+        "combos":  [
+                       "dev"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Web Browsers",
+        "descriptionEn":  "Open-source, privacy-focused web browser"
+    },
+    {
+        "id":  "brave",
+        "name":  "Brave Browser",
+        "category":  "Trình Duyệt Web (Web Browsers)",
+        "description":  "Trình duyệt chặn quảng cáo tự động, tốc độ cao",
+        "installMethod":  "winget",
+        "wingetId":  "Brave.Brave",
+        "directUrl":  "github-latest://brave/brave-browser|BraveBrowserStandaloneSilentSetup\\.exe$",
+        "silentArgs":  "",
+        "detectKeywords":  [
+                               "Brave"
+                           ],
+        "combos":  [
+                       "media"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Web Browsers",
+        "descriptionEn":  "Fast browser with built-in ad \u0026 tracker blocking"
+    },
+    {
+        "id":  "edge",
+        "name":  "Microsoft Edge",
+        "category":  "Trình Duyệt Web (Web Browsers)",
+        "description":  "Trình duyệt tích hợp sẵn Microsoft",
+        "installMethod":  "winget",
+        "wingetId":  "Microsoft.Edge",
+        "directUrl":  "https://go.microsoft.com/fwlink/?linkid=2109047\u0026Channel=Stable\u0026language=en\u0026brand=M100",
+        "silentArgs":  "/silent /install",
+        "detectKeywords":  [
+                               "Microsoft Edge"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Web Browsers",
+        "descriptionEn":  "Official Microsoft Chromium-based browser"
+    },
+    {
+        "id":  "opera",
+        "name":  "Opera One",
+        "category":  "Trình Duyệt Web (Web Browsers)",
+        "description":  "Trình duyệt tích hợp VPN và Aria AI",
+        "installMethod":  "winget",
+        "wingetId":  "Opera.Opera",
+        "directUrl":  "https://net.geo.opera.com/opera/stable/windows",
+        "silentArgs":  "/silent /launchbrowser=0 /setdefaultbrowser=0 /allusers=0",
+        "detectKeywords":  [
+                               "Opera"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Web Browsers",
+        "descriptionEn":  "Feature-rich browser with built-in VPN \u0026 Aria AI"
+    },
+    {
+        "id":  "zen",
+        "name":  "Zen Browser",
+        "category":  "Trình Duyệt Web (Web Browsers)",
+        "description":  "Trình duyệt giao diện tối giản hiện đại",
+        "installMethod":  "winget",
+        "wingetId":  "Zen-Team.Zen-Browser",
+        "directUrl":  "github-latest://zen-browser/desktop|zen\\.installer\\.exe$",
+        "silentArgs":  "/S",
+        "detectKeywords":  [
+                               "Zen Browser"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Web Browsers",
+        "descriptionEn":  "Modern minimalist web browser"
+    },
+    {
+        "id":  "unikey",
+        "name":  "UniKey",
+        "category":  "Bộ Gõ Tiếng Việt \u0026 Tiện Ích Tệp",
+        "description":  "Bộ gõ tiếng Việt huyền thoại, siêu nhẹ",
+        "installMethod":  "direct",
+        "wingetId":  "",
+        "directUrl":  "https://www.unikey.org/assets/release/unikey46RC2-230919-win64.zip",
+        "silentArgs":  "",
+        "isZipPortable":  true,
+        "portableExeName":  "UniKeyNT.exe",
+        "detectKeywords":  [
+                               "UniKey"
+                           ],
+        "combos":  [
+                       "office",
+                       "essential"
+                   ],
+        "isSelected":  true,
+        "isDefaultPreset":  true,
+        "categoryEn":  "Vietnamese IME \u0026 File Utilities",
+        "descriptionEn":  "Classic ultra-lightweight Vietnamese input method"
+    },
+    {
+        "id":  "evkey",
+        "name":  "EVKey",
+        "category":  "Bộ Gõ Tiếng Việt \u0026 Tiện Ích Tệp",
+        "description":  "Bộ gõ tiếng Việt hiện đại, sửa lỗi gợi ý Telex",
+        "installMethod":  "winget",
+        "wingetId":  "LamQuangMinh.EVKey",
+        "directUrl":  "https://github.com/lamquangminh/EVKey/releases/download/Release/EVKey.zip",
+        "silentArgs":  "",
+        "isZipPortable":  true,
+        "portableExeName":  "EVKey64.exe",
+        "detectKeywords":  [
+                               "EVKey"
+                           ],
+        "combos":  [
+                       "dev",
+                       "media"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Vietnamese IME \u0026 File Utilities",
+        "descriptionEn":  "Modern Vietnamese IME with Telex auto-suggest fix"
+    },
+    {
+        "id":  "openkey",
+        "name":  "OpenKey",
+        "category":  "Bộ Gõ Tiếng Việt \u0026 Tiện Ích Tệp",
+        "description":  "Bộ gõ tiếng Việt mã nguồn mở",
+        "installMethod":  "winget",
+        "wingetId":  "tuyenvm.OpenKey",
+        "directUrl":  "github-latest://tuyenvm/OpenKey|OpenKey.*Windows.*\\.zip$",
+        "silentArgs":  "",
+        "isZipPortable":  true,
+        "portableExeName":  "OpenKey64.exe",
+        "detectKeywords":  [
+                               "OpenKey"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Vietnamese IME \u0026 File Utilities",
+        "descriptionEn":  "Open-source Vietnamese input method"
+    },
+    {
+        "id":  "7zip",
+        "name":  "7-Zip",
+        "category":  "Bộ Gõ Tiếng Việt \u0026 Tiện Ích Tệp",
+        "description":  "Trình nén và giải nén miễn phí, cực nhẹ",
+        "installMethod":  "winget",
+        "wingetId":  "7zip.7zip",
+        "directUrl":  "https://www.7-zip.org/a/7z2408-x64.exe",
+        "silentArgs":  "/S",
+        "detectKeywords":  [
+                               "7-Zip"
+                           ],
+        "combos":  [
+                       "dev",
+                       "essential"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Vietnamese IME \u0026 File Utilities",
+        "descriptionEn":  "Free, ultra-lightweight archive manager"
+    },
+    {
+        "id":  "winrar",
+        "name":  "WinRAR",
+        "category":  "Bộ Gõ Tiếng Việt \u0026 Tiện Ích Tệp",
+        "description":  "Trình giải nén tệp tin phổ biến nhất",
+        "installMethod":  "winget",
+        "wingetId":  "RARLab.WinRAR",
+        "directUrl":  "https://www.rarlab.com/rar/winrar-x64-701.exe",
+        "silentArgs":  "/S",
+        "detectKeywords":  [
+                               "WinRAR"
+                           ],
+        "combos":  [
+                       "office",
+                       "media",
+                       "essential"
+                   ],
+        "isSelected":  true,
+        "isDefaultPreset":  true,
+        "categoryEn":  "Vietnamese IME \u0026 File Utilities",
+        "descriptionEn":  "Most widely used RAR/ZIP archive utility"
+    },
+    {
+        "id":  "everything",
+        "name":  "Everything",
+        "category":  "Bộ Gõ Tiếng Việt \u0026 Tiện Ích Tệp",
+        "description":  "Tìm kiếm tức thì các tệp trong ổ cứng chỉ 1 giây",
+        "installMethod":  "winget",
+        "wingetId":  "voidtools.Everything",
+        "directUrl":  "https://www.voidtools.com/Everything-1.4.1.1026.x64-Setup.exe",
+        "silentArgs":  "/S",
+        "detectKeywords":  [
+                               "Everything"
+                           ],
+        "combos":  [
+                       "dev"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Vietnamese IME \u0026 File Utilities",
+        "descriptionEn":  "Instant local file \u0026 folder search in 1 second"
+    },
+    {
+        "id":  "powertoys",
+        "name":  "Microsoft PowerToys",
+        "category":  "Bộ Gõ Tiếng Việt \u0026 Tiện Ích Tệp",
+        "description":  "Bộ công cụ đa năng xuất chúng cho Windows",
+        "installMethod":  "winget",
+        "wingetId":  "Microsoft.PowerToys",
+        "directUrl":  "github-latest://microsoft/PowerToys|PowerToysUserSetup-.*-x64\\.exe$",
+        "silentArgs":  "/quiet /norestart",
+        "detectKeywords":  [
+                               "PowerToys"
+                           ],
+        "combos":  [
+                       "dev"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Vietnamese IME \u0026 File Utilities",
+        "descriptionEn":  "Official Microsoft power-user utility suite for Windows"
+    },
+    {
+        "id":  "rufus",
+        "name":  "Rufus",
+        "category":  "Bộ Gõ Tiếng Việt \u0026 Tiện Ích Tệp",
+        "description":  "Tạo USB cài Windows / Linux nhanh chóng",
+        "installMethod":  "winget",
+        "wingetId":  "Rufus.Rufus",
+        "directUrl":  "github-latest://pbatard/rufus|rufus-[0-9.]+p\\.exe$",
+        "silentArgs":  "__PORTABLE_EXE__",
+        "detectKeywords":  [
+                               "Rufus"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Vietnamese IME \u0026 File Utilities",
+        "descriptionEn":  "Fast bootable Windows \u0026 Linux USB creator"
+    },
+    {
+        "id":  "teracopy",
+        "name":  "TeraCopy",
+        "category":  "Bộ Gõ Tiếng Việt \u0026 Tiện Ích Tệp",
+        "description":  "Tăng tốc và tạm dừng khi sao chép tệp tin",
+        "installMethod":  "winget",
+        "wingetId":  "CodeSector.TeraCopy",
+        "directUrl":  "https://www.codesector.com/files/teracopy.exe",
+        "silentArgs":  "/exenoui /qn",
+        "detectKeywords":  [
+                               "TeraCopy"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Vietnamese IME \u0026 File Utilities",
+        "descriptionEn":  "Faster file copy with pause/resume \u0026 checksum verify"
+    },
+    {
+        "id":  "crystaldiskinfo",
+        "name":  "CrystalDiskInfo",
+        "category":  "Bộ Gõ Tiếng Việt \u0026 Tiện Ích Tệp",
+        "description":  "Kiểm tra sức khỏe ổ cứng SSD / HDD",
+        "installMethod":  "winget",
+        "wingetId":  "CrystalDewWorld.CrystalDiskInfo",
+        "directUrl":  "scoop://Extras/crystaldiskinfo",
+        "silentArgs":  "",
+        "isZipPortable":  true,
+        "portableExeName":  "DiskInfo64.exe",
+        "detectKeywords":  [
+                               "CrystalDiskInfo"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Vietnamese IME \u0026 File Utilities",
+        "descriptionEn":  "SSD / HDD SMART health monitoring utility"
+    },
+    {
+        "id":  "cpuz",
+        "name":  "CPU-Z",
+        "category":  "Bộ Gõ Tiếng Việt \u0026 Tiện Ích Tệp",
+        "description":  "Xem thông tin chi tiết CPU, RAM, Mainboard",
+        "installMethod":  "winget",
+        "wingetId":  "CPUID.CPU-Z",
+        "directUrl":  "https://download.cpuid.com/cpu-z/cpu-z_2.11-en.exe",
+        "silentArgs":  "/VERYSILENT /NORESTART",
+        "detectKeywords":  [
+                               "CPU-Z"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Vietnamese IME \u0026 File Utilities",
+        "descriptionEn":  "Detailed CPU, RAM \u0026 Motherboard hardware inspector"
+    },
+    {
+        "id":  "office2016-lite",
+        "name":  "Microsoft Office 2016 (Word, Excel, PPT)",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Khuyên dùng: File IMG gốc Office 2016 chính chủ MS (ổn định, không lỗi khung trắng)",
+        "installMethod":  "office-img",
+        "wingetId":  "ProfessionalRetail",
+        "directUrl":  "https://officecdn.microsoft.com/db/492350F6-3A01-4F97-B9C0-C7C6DDF67D60/media/en-US/ProfessionalRetail.img",
+        "silentArgs":  "Access,Groove,InfoPath,Lync,OneDrive,OneNote,Outlook,Publisher,SharePointDesigner,Teams",
+        "detectKeywords":  [
+                               "Microsoft Office",
+                               "Office 16",
+                               "Professional",
+                               "ProPlus"
+                           ],
+        "combos":  [
+                       "office",
+                       "essential"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "Recommended: Original Microsoft Office 2016 IMG (stable, zero UI glitches)"
+    },
+    {
+        "id":  "office2019-ltsc",
+        "name":  "Microsoft Office 2019 ProPlus (Word, Excel, PPT)",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Bản Office 2019 Volume chính chủ Microsoft ODT — nhẹ, ổn định cho Win 10/11",
+        "installMethod":  "office-odt",
+        "wingetId":  "ProPlus2019Volume",
+        "directUrl":  "PerpetualVL2019",
+        "silentArgs":  "Access,Groove,InfoPath,Lync,OneDrive,OneNote,Outlook,Publisher,SharePointDesigner,Teams",
+        "detectKeywords":  [
+                               "Office Professional Plus 2019",
+                               "ProPlus2019Volume",
+                               "Office 2019"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "Official Microsoft ODT Office 2019 Volume — lightweight \u0026 stable for Win 10/11"
+    },
+    {
+        "id":  "office2021-ltsc",
+        "name":  "Microsoft Office LTSC 2021 (Word, Excel, PPT)",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Bản Volume doanh nghiệp ổn định, không ép đăng nhập",
+        "installMethod":  "office-odt",
+        "wingetId":  "ProPlus2021Volume",
+        "directUrl":  "PerpetualVL2021",
+        "silentArgs":  "Access,Groove,InfoPath,Lync,OneDrive,OneNote,Outlook,Publisher,SharePointDesigner,Teams",
+        "detectKeywords":  [
+                               "LTSC Professional Plus 2021",
+                               "ProPlus2021Volume"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "Enterprise Volume LTSC 2021 — stable, no forced sign-in"
+    },
+    {
+        "id":  "office2024-ltsc",
+        "name":  "Microsoft Office LTSC 2024 (Word, Excel, PPT)",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Bản Office LTSC 2024 mới nhất chính chủ Microsoft ODT — giao diện hiện đại, không ép đăng nhập",
+        "installMethod":  "office-odt",
+        "wingetId":  "ProPlus2024Volume",
+        "directUrl":  "PerpetualVL2024",
+        "silentArgs":  "Access,Groove,InfoPath,Lync,OneDrive,OneNote,Outlook,Publisher,SharePointDesigner,Teams",
+        "detectKeywords":  [
+                               "LTSC Professional Plus 2024",
+                               "ProPlus2024Volume",
+                               "Office 2024"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "Latest Official Microsoft ODT Office LTSC 2024 — modern UI, no forced sign-in"
+    },
+    {
+        "id":  "office365",
+        "name":  "Microsoft 365 (Office)",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Bộ ứng dụng văn phòng chính hãng Microsoft 365",
+        "installMethod":  "office-odt",
+        "wingetId":  "O365ProPlusRetail",
+        "directUrl":  "Current",
+        "silentArgs":  "Groove,Lync,OneDrive,Teams",
+        "detectKeywords":  [
+                               "Microsoft 365"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "Official Microsoft 365 subscription productivity suite"
+    },
+    {
+        "id":  "libreoffice",
+        "name":  "LibreOffice",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Bộ ứng dụng văn phòng mở rộng hoàn toàn miễn phí",
+        "installMethod":  "winget",
+        "wingetId":  "TheDocumentFoundation.LibreOffice",
+        "directUrl":  "https://downloadarchive.documentfoundation.org/libreoffice/old/24.8.2.1/win/x86_64/LibreOffice_24.8.2.1_Win_x86-64.msi",
+        "silentArgs":  "/qn",
+        "detectKeywords":  [
+                               "LibreOffice"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "Completely free \u0026 open-source office suite"
+    },
+    {
+        "id":  "onlyoffice",
+        "name":  "ONLYOFFICE Desktop Editors",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Thay thế Word/Excel/PPT miễn phí, chuẩn định dạng MS Office, tải siêu nhanh",
+        "installMethod":  "winget",
+        "wingetId":  "ONLYOFFICE.DesktopEditors",
+        "directUrl":  "github-latest://ONLYOFFICE/DesktopEditors|DesktopEditors_x64\\.exe$",
+        "silentArgs":  "/VERYSILENT /NORESTART",
+        "detectKeywords":  [
+                               "ONLYOFFICE"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "Free MS Office-compatible Word/Excel/PPT desktop editors"
+    },
+    {
+        "id":  "wpsoffice",
+        "name":  "WPS Office",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Bộ văn phòng giao diện đẹp, nhẹ, tương thích cao",
+        "installMethod":  "winget",
+        "wingetId":  "Kingsoft.WPSOffice",
+        "directUrl":  "https://wdl1.pcfg.cache.wpscdn.com/wpsdl/wpsoffice/onlinesetup/distsrc/601.1229/wpsinst/wps_office_inst.exe",
+        "silentArgs":  "/S",
+        "detectKeywords":  [
+                               "WPS Office"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "Lightweight, modern office suite with high compatibility"
+    },
+    {
+        "id":  "foxit",
+        "name":  "Foxit PDF Reader",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Trình đọc và ghi chú file PDF thông dụng, nhẹ",
+        "installMethod":  "winget",
+        "wingetId":  "Foxit.FoxitReader",
+        "directUrl":  "https://www.foxit.com/downloads/latest.html?product=Foxit-Reader\u0026platform=Windows\u0026language=English\u0026package_type=exe",
+        "silentArgs":  "/VERYSILENT /NORESTART",
+        "detectKeywords":  [
+                               "Foxit"
+                           ],
+        "combos":  [
+                       "office"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "Fast, lightweight PDF reader \u0026 annotator"
+    },
+    {
+        "id":  "adobereader",
+        "name":  "Adobe Acrobat Reader",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Trình đọc PDF chuẩn mực từ Adobe",
+        "installMethod":  "winget",
+        "wingetId":  "Adobe.Acrobat.Reader.64-bit",
+        "directUrl":  "https://ardownload2.adobe.com/pub/adobe/reader/win/AcrobatDC/2400220895/AcroRdrDC2400220895_en_US.exe",
+        "silentArgs":  "/sAll /rs /msi EULA_ACCEPT=YES",
+        "detectKeywords":  [
+                               "Adobe Acrobat"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "Industry-standard PDF reader from Adobe"
+    },
+    {
+        "id":  "notion",
+        "name":  "Notion",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Không gian ghi chú, quản lý công việc tất cả trong một",
+        "installMethod":  "winget",
+        "wingetId":  "Notion.Notion",
+        "directUrl":  "https://www.notion.so/desktop/windows/download",
+        "silentArgs":  "/S",
+        "detectKeywords":  [
+                               "Notion"
+                           ],
+        "combos":  [
+
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "All-in-one notes, docs \u0026 task management workspace"
+    },
+    {
+        "id":  "obsidian",
+        "name":  "Obsidian",
+        "category":  "Văn Phòng \u0026 Tài Liệu (Office \u0026 PDF)",
+        "description":  "Ghi chú liên kết Markdown lưu trữ offline bảo mật",
+        "installMethod":  "winget",
+        "wingetId":  "Obsidian.Obsidian",
+        "directUrl":  "github-latest://obsidianmd/obsidian-releases|Obsidian\\.[0-9.]+\\.exe$",
+        "silentArgs":  "/S",
+        "detectKeywords":  [
+                               "Obsidian"
+                           ],
+        "combos":  [
+                       "dev"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Office \u0026 PDF Documents",
+        "descriptionEn":  "Offline-first Markdown knowledge base \u0026 note-taking app"
+    },
+    {
+        "id":  "zalo",
+        "name":  "Zalo PC",
+        "category":  "Liên Lạc, Hỗ Trợ \u0026 Giải Trí (Media \u0026 Stream)",
+        "description":  "Ứng dụng nhắn tin \u0026 gửi file phổ biến tại Việt Nam",
+        "installMethod":  "winget",
+        "wingetId":  "VNGCorp.Zalo",
+        "directUrl":  "https://zalo.me/download/zalo-pc?utm=90000",
+        "silentArgs":  "/S",
+        "detectKeywords":  [
+                               "Zalo"
+                           ],
+        "combos":  [
+                       "office",
+                       "media",
+                       "essential"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Communication, Remote \u0026 Media",
+        "descriptionEn":  "Popular messaging \u0026 file-sharing app in Vietnam"
+    },
+    {
+        "id":  "rustdesk",
+        "name":  "RustDesk",
+        "category":  "Liên Lạc, Hỗ Trợ \u0026 Giải Trí (Media \u0026 Stream)",
+        "description":  "Điều khiển từ xa mã nguồn mở, không giới hạn thời gian",
+        "installMethod":  "winget",
+        "wingetId":  "RustDesk.RustDesk",
+        "directUrl":  "github-latest://rustdesk/rustdesk|rustdesk-.*-x86_64\\.(msi|exe)$",
+        "silentArgs":  "--silent-install",
+        "detectKeywords":  [
+                               "RustDesk"
+                           ],
+        "combos":  [
+                       "office",
+                       "essential"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Communication, Remote \u0026 Media",
+        "descriptionEn":  "Open-source remote desktop with no session time limits"
+    },
+    {
+        "id":  "ultraviewer",
+        "name":  "UltraViewer",
+        "category":  "Liên Lạc, Hỗ Trợ \u0026 Giải Trí (Media \u0026 Stream)",
+        "description":  "Điều khiển máy tính từ xa phổ biến tại Việt Nam",
+        "installMethod":  "winget",
+        "wingetId":  "DucFabulous.UltraViewer",
+        "directUrl":  "https://www.ultraviewer.net/vi/UltraViewer_setup_6.6_vi.exe",
+        "silentArgs":  "/VERYSILENT /NORESTART",
+        "detectKeywords":  [
+                               "UltraViewer"
+                           ],
+        "combos":  [
+                       "office"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Communication, Remote \u0026 Media",
+        "descriptionEn":  "Popular remote desktop support tool in Vietnam"
+    },
+    {
+        "id":  "vlc",
+        "name":  "VLC Media Player",
+        "category":  "Liên Lạc, Hỗ Trợ \u0026 Giải Trí (Media \u0026 Stream)",
+        "description":  "Xem mọi định dạng video \u0026 âm thanh không cần codec",
+        "installMethod":  "winget",
+        "wingetId":  "VideoLAN.VLC",
+        "directUrl":  "https://download.videolan.org/pub/videolan/vlc/3.0.21/win64/vlc-3.0.21-win64.exe",
+        "silentArgs":  "/L=1033 /S",
+        "detectKeywords":  [
+                               "VLC media player"
+                           ],
+        "combos":  [
+                       "office",
+                       "media"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Communication, Remote \u0026 Media",
+        "descriptionEn":  "Plays all video \u0026 audio formats with no extra codecs needed"
+    },
+    {
+        "id":  "obs",
+        "name":  "OBS Studio",
+        "category":  "Liên Lạc, Hỗ Trợ \u0026 Giải Trí (Media \u0026 Stream)",
+        "description":  "Quay màn hình và livestream chuyên nghiệp miễn phí",
+        "installMethod":  "winget",
+        "wingetId":  "OBSProject.OBSStudio",
+        "directUrl":  "github-latest://obsproject/obs-studio|OBS-Studio-.*-Windows-x64-Installer\\.exe$",
+        "silentArgs":  "/S",
+        "detectKeywords":  [
+                               "OBS Studio"
+                           ],
+        "combos":  [
+                       "media"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Communication, Remote \u0026 Media",
+        "descriptionEn":  "Free professional screen recording \u0026 livestreaming studio"
+    },
+    {
+        "id":  "discord",
+        "name":  "Discord",
+        "category":  "Liên Lạc, Hỗ Trợ \u0026 Giải Trí (Media \u0026 Stream)",
+        "description":  "Chat voice, stream màn hình cho cộng đồng \u0026 game thủ",
+        "installMethod":  "winget",
+        "wingetId":  "Discord.Discord",
+        "directUrl":  "https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable\u0026platform=win\u0026arch=x64",
+        "silentArgs":  "-s",
+        "detectKeywords":  [
+                               "Discord"
+                           ],
+        "combos":  [
+                       "media"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Communication, Remote \u0026 Media",
+        "descriptionEn":  "Voice chat, screen sharing \u0026 community platform"
+    },
+    {
+        "id":  "telegram",
+        "name":  "Telegram Desktop",
+        "category":  "Liên Lạc, Hỗ Trợ \u0026 Giải Trí (Media \u0026 Stream)",
+        "description":  "Nhắn tin tốc độ cao, gửi file dung lượng lớn",
+        "installMethod":  "winget",
+        "wingetId":  "Telegram.TelegramDesktop",
+        "directUrl":  "https://telegram.org/dl/desktop/win64",
+        "silentArgs":  "/VERYSILENT /NORESTART",
+        "detectKeywords":  [
+                               "Telegram"
+                           ],
+        "combos":  [
+                       "dev",
+                       "media"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Communication, Remote \u0026 Media",
+        "descriptionEn":  "High-speed messaging with large file transfer support"
+    },
+    {
+        "id":  "vcredist",
+        "name":  "Visual C++ 2015-2022 Redist",
+        "category":  "Lập Trình \u0026 Thư Viện Nền (Developer \u0026 Runtime)",
+        "description":  "Thư viện nền bắt buộc cho game và phần mềm đồ họa",
+        "installMethod":  "winget",
+        "wingetId":  "Microsoft.VCRedist.2015+.x64",
+        "directUrl":  "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+        "silentArgs":  "/install /quiet /norestart",
+        "detectKeywords":  [
+                               "Visual C++ 2015-2022",
+                               "Visual C++ 2022"
+                           ],
+        "combos":  [
+                       "office",
+                       "dev",
+                       "media",
+                       "essential"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Developer Tools \u0026 Runtimes",
+        "descriptionEn":  "Essential runtime libraries required by games \u0026 graphics apps"
+    },
+    {
+        "id":  "antigravity",
+        "name":  "Google Antigravity",
+        "category":  "Lập Trình \u0026 Thư Viện Nền (Developer \u0026 Runtime)",
+        "description":  "IDE \u0026 Trợ lý AI Agent thế hệ mới từ Google DeepMind",
+        "installMethod":  "winget",
+        "wingetId":  "Google.Antigravity",
+        "directUrl":  "winget-manifest://Google.Antigravity|Google.AntigravityIDE",
+        "silentArgs":  "/SP- /VERYSILENT /NORESTART",
+        "detectKeywords":  [
+                               "Antigravity"
+                           ],
+        "combos":  [
+                       "dev"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Developer Tools \u0026 Runtimes",
+        "descriptionEn":  "Next-gen AI Agent IDE from Google DeepMind"
+    },
+    {
+        "id":  "vscode",
+        "name":  "Visual Studio Code",
+        "category":  "Lập Trình \u0026 Thư Viện Nền (Developer \u0026 Runtime)",
+        "description":  "Trình soạn thảo code phổ biến nhất từ Microsoft",
+        "installMethod":  "winget",
+        "wingetId":  "Microsoft.VisualStudioCode",
+        "directUrl":  "https://code.visualstudio.com/sha/download?build=stable\u0026os=win32-x64-user",
+        "silentArgs":  "/VERYSILENT /NORESTART /MERGETASKS=!runcode",
+        "detectKeywords":  [
+                               "Visual Studio Code"
+                           ],
+        "combos":  [
+                       "dev"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Developer Tools \u0026 Runtimes",
+        "descriptionEn":  "Most popular source-code editor from Microsoft"
+    },
+    {
+        "id":  "git",
+        "name":  "Git",
+        "category":  "Lập Trình \u0026 Thư Viện Nền (Developer \u0026 Runtime)",
+        "description":  "Hệ thống quản lý mã nguồn phân tán chuẩn lập trình",
+        "installMethod":  "winget",
+        "wingetId":  "Git.Git",
+        "directUrl":  "github-latest://git-for-windows/git|Git-.*-64-bit\\.exe$",
+        "silentArgs":  "/VERYSILENT /NORESTART",
+        "detectKeywords":  [
+                               "Git"
+                           ],
+        "combos":  [
+                       "dev"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Developer Tools \u0026 Runtimes",
+        "descriptionEn":  "Industry-standard distributed version control system"
+    },
+    {
+        "id":  "nodejs",
+        "name":  "Node.js LTS",
+        "category":  "Lập Trình \u0026 Thư Viện Nền (Developer \u0026 Runtime)",
+        "description":  "Môi trường chạy JavaScript / npm bản ổn định dài hạn",
+        "installMethod":  "winget",
+        "wingetId":  "OpenJS.NodeJS.LTS",
+        "directUrl":  "https://nodejs.org/dist/v22.11.0/node-v22.11.0-x64.msi",
+        "silentArgs":  "/qn",
+        "detectKeywords":  [
+                               "Node.js"
+                           ],
+        "combos":  [
+                       "dev"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Developer Tools \u0026 Runtimes",
+        "descriptionEn":  "Long-Term Support JavaScript / npm runtime environment"
+    },
+    {
+        "id":  "python3",
+        "name":  "Python 3.12",
+        "category":  "Lập Trình \u0026 Thư Viện Nền (Developer \u0026 Runtime)",
+        "description":  "Ngôn ngữ lập trình AI, tự động hóa \u0026 khoa học dữ liệu",
+        "installMethod":  "winget",
+        "wingetId":  "Python.Python.3.12",
+        "directUrl":  "https://www.python.org/ftp/python/3.12.7/python-3.12.7-amd64.exe",
+        "silentArgs":  "/quiet InstallAllUsers=0 PrependPath=1",
+        "detectKeywords":  [
+                               "Python 3."
+                           ],
+        "combos":  [
+                       "dev"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Developer Tools \u0026 Runtimes",
+        "descriptionEn":  "Programming language for AI, automation \u0026 data science"
+    },
+    {
+        "id":  "notepadpp",
+        "name":  "Notepad++",
+        "category":  "Lập Trình \u0026 Thư Viện Nền (Developer \u0026 Runtime)",
+        "description":  "Trình sửa text \u0026 code siêu nhẹ thay thế Notepad",
+        "installMethod":  "winget",
+        "wingetId":  "Notepad++.Notepad++",
+        "directUrl":  "github-latest://notepad-plus-plus/notepad-plus-plus|npp\\..*\\.Installer\\.x64\\.exe$",
+        "silentArgs":  "/S",
+        "detectKeywords":  [
+                               "Notepad++"
+                           ],
+        "combos":  [
+                       "dev"
+                   ],
+        "isSelected":  false,
+        "isDefaultPreset":  false,
+        "categoryEn":  "Developer Tools \u0026 Runtimes",
+        "descriptionEn":  "Ultra-lightweight source code \u0026 text editor"
+    }
+]

@@ -1,0 +1,12 @@
+# Rust build artifacts
+/target/
+
+# Local runtime config / staging / downloads
+/Config/
+/Tools/
+/DryRun_Staging/
+/AllTechnician_ISO_Downloads/
+*.log
+*.iso
+*.wim
+*.esd

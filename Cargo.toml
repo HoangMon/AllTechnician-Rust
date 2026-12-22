@@ -1,0 +1,66 @@
+[package]
+name = "all-technician"
+version = "1.0.0"
+edition = "2021"
+authors = ["Tuấn Minh <Pigger0512@gmail.com>"]
+description = "AllTechnician v1.0.0 — Công cụ kỹ thuật cài lại Windows 1-Click, tối ưu & sửa lỗi hệ thống siêu nhẹ bằng Rust Native"
+license = "MIT"
+repository = "https://github.com/HoangMon/AllTechnician-Rust"
+
+[[bin]]
+name = "AllTechnician"
+path = "src/main.rs"
+
+[dependencies]
+# Native GPU/Software-fallback GUI (DirectX 12 / DirectX 11 / WARP + OpenGL Glow fallback cho VM & ARM64)
+eframe = { version = "0.31", default-features = false, features = ["wgpu", "glow", "default_fonts"] }
+egui = "0.31"
+
+# Async runtime & networking (pure-Rust rustls, zero external DLLs)
+tokio = { version = "1.44", features = ["rt-multi-thread", "macros", "sync", "time", "process", "fs", "io-util"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json", "stream"] }
+futures-util = "0.3"
+bytes = "1"
+url = "2.5"
+
+# Serialization & data
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Native OS dialogs, clipboard, images, filesystem, crypto
+rfd = "0.15"
+arboard = "3.7"
+image = { version = "0.25", default-features = false, features = ["png", "ico"] }
+chrono = "0.4"
+regex = "1.11"
+sha1 = "0.10"
+anyhow = "1"
+walkdir = "2.5"
+dirs = "6"
+
+# Direct Windows Win32 API bindings
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_System_Ioctl",
+    "Win32_System_Memory",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Registry",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[build-dependencies]
+winres = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"

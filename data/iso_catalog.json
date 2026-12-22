@@ -1,0 +1,710 @@
+[
+    {
+        "id":  "win10-enterprise-g-19045-7811-lehanhpc-x64",
+        "badge":  "🌐 Nguồn Cộng Đồng Ngoài MS: Lê Hạnh PC (Mở Trình Duyệt Tự Tải)",
+        "badgeColor":  "#F59E0B",
+        "title":  "Windows 10 Enterprise G 22H2 (Build 19045.7811 · Lê Hạnh PC)",
+        "architecture":  "x64",
+        "size":  "6.41 GB",
+        "language":  "English (US)",
+        "build":  "19045.7811 (22H2 Enterprise G · Nguồn cộng đồng)",
+        "fileName":  "windows_10_enterprise_g_version_22h2_build_19045.7811_x64.iso",
+        "categories":  [
+                           "Bản Quốc Dân",
+                           "Siêu Nhẹ / Tiny",
+                           "Windows 10",
+                           "LTSC / IoT",
+                           "Máy Yếu / Cũ"
+                       ],
+        "summary":  "Bản Windows 10 Enterprise G 22H2 Build 19045.7811 x64 nguồn cộng đồng (Lê Hạnh PC) — mở trên trình duyệt để khách tự tải về rồi bấm \u0027Chọn File\u0027 nạp vào tool. Khuyên dùng bản Microsoft Official LTSC cho máy công ty/doanh nghiệp.",
+        "highlights":  [
+                           "Nguồn tải bên ngoài Microsoft (mở trực tiếp trang SharePoint trên trình duyệt để khách bấm Download)",
+                           "Windows 10 Enterprise G 22H2 Build 19045.7811 x64 — sạch app rác, ít dịch vụ chạy ngầm",
+                           "Lưu ý: Nếu copy link tự dán trình duyệt nhớ không để khoảng trắng trước \u0027.com\u0027 hoặc quanh dấu \u0027=\u0027; tải xong bấm \u0027Chọn File\u0027 trong màn hình Reinstall",
+                           "SHA-1: d933f9890f1f1c24306fb6125cd478c97d5eae78"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Nguồn Cộng Đồng Ngoài MS (SharePoint Guest · Tự tải qua trình duyệt)",
+                            "url":  "https://thptanlac-my.sharepoint.com/:u:/g/personal/vokimhan69_thptanlac_onmicrosoft_com/IQCjRSzoFUZfRq6jPmiKyuEJAWBoIXNN4u4rl2NP0zIjCfU?e=bsrTZM",
+                            "speedTag":  "External Browser"
+                        }
+                    ],
+        "badgeEn":  "🌐 Community Source (Non-MS): Le Hanh PC (Download via Browser)",
+        "summaryEn":  "Community-sourced Windows 10 Enterprise G 22H2 Build 19045.7811 x64 (Le Hanh PC) — opens in browser to download, then click \u0027Browse\u0027 to load into the tool. Microsoft Official LTSC is recommended for business PCs.",
+        "highlightsEn":  [
+                             "External community source (opens SharePoint page in browser to download)",
+                             "Windows 10 Enterprise G 22H2 Build 19045.7811 x64 — clean, minimal background services",
+                             "After downloading, click \u0027Browse\u0027 in the 1-Click Reinstall screen to load the ISO",
+                             "SHA-1: d933f9890f1f1c24306fb6125cd478c97d5eae78"
+                         ]
+    },
+    {
+        "id":  "win10-ltsc-2021-x64",
+        "badge":  "👑 Bản Quốc Dân: Siêu Mượt, Nhẹ \u0026 Bền Bỉ Nhất (MS Official)",
+        "badgeColor":  "#F59E0B",
+        "title":  "Windows 10 Enterprise LTSC 2021 (Microsoft Official)",
+        "architecture":  "x64",
+        "size":  "4.52 GB",
+        "language":  "English (US)",
+        "build":  "19044.1288 (21H2 LTSC · Official CDN)",
+        "fileName":  "19044.1288.211006-0501.21h2_release_svc_refresh_CLIENT_LTSC_EVAL_x64FRE_en-us.iso",
+        "categories":  [
+                           "Bản Quốc Dân",
+                           "Siêu Nhẹ / Tiny",
+                           "Windows 10",
+                           "LTSC / IoT",
+                           "Máy Yếu / Cũ"
+                       ],
+        "summary":  "Bản Win 10 nhẹ \u0026 ổn định nhất từ Microsoft cho máy yếu (RAM 2GB - 4GB), máy chơi game cần FPS ổn định và máy văn phòng.",
+        "highlights":  [
+                           "Tải trực tiếp tốc độ tối đa từ Microsoft Official CDN",
+                           "Siêu sạch: Không Cortana, không Xbox bloatware, không News rác hay quảng cáo",
+                           "Tiêu thụ RAM chỉ ~1.2 GB - 1.4 GB khi khởi động",
+                           "Độ trễ DPC Latency cực thấp, tối ưu hóa FPS cho game thủ"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Microsoft Official CDN (Direct ISO - x64)",
+                            "url":  "https://software-static.download.prss.microsoft.com/dbazure/444969d5-f34g-4e03-ac9d-1f9786c69161/19044.1288.211006-0501.21h2_release_svc_refresh_CLIENT_LTSC_EVAL_x64FRE_en-us.iso",
+                            "speedTag":  "MS Official"
+                        }
+                    ],
+        "badgeEn":  "👑 Most Popular: Ultra-Smooth, Lightweight \u0026 Rock-Solid (MS Official)",
+        "summaryEn":  "Lightest and most stable official Microsoft Windows 10 for low-end PCs (2–4 GB RAM), gaming rigs needing steady FPS, and office workstations.",
+        "highlightsEn":  [
+                             "Direct high-speed download from Microsoft Official CDN",
+                             "Ultra clean: no Cortana, no Xbox bloatware, no News/ads",
+                             "Uses only ~1.2–1.4 GB RAM at idle",
+                             "Very low DPC latency, great for gaming FPS stability"
+                         ]
+    },
+    {
+        "id":  "win10-retail-22h2-x64",
+        "badge":  "💼 Bản Văn Phòng Quốc Dân: Windows 10 Home / Pro 22H2 (Chính Chủ MS)",
+        "badgeColor":  "#38BDF8",
+        "title":  "Windows 10 Home / Pro 22H2 (Microsoft Official x64)",
+        "architecture":  "x64",
+        "size":  "5.70 GB",
+        "language":  "English (US)",
+        "build":  "19045.2965 (22H2 Final Retail · MS Official)",
+        "fileName":  "Win10_22H2_English_x64v1.iso",
+        "categories":  [
+                           "Bản Quốc Dân",
+                           "Windows 10"
+                       ],
+        "summary":  "Bản Windows 10 Home / Pro 22H2 nguyên gốc chính chủ trực tiếp từ máy chủ Microsoft: tương thích 100% Office, MISA, chữ ký số USB Token, game anti-cheat (LOL/Valorant) \u0026 Microsoft Store.",
+        "highlights":  [
+                           "Tải trực tiếp từ máy chủ Microsoft Official CDN (Fido) kèm dự phòng Internet Archive",
+                           "Bao gồm đầy đủ Windows 10 Home, Home Single Language, Pro, Education trong cùng 1 file ISO (tự chọn Home hoặc Pro lúc cài)",
+                           "Kết hợp Windows Optimizer trong tool giúp dọn sạch app rác tự động sau cài"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Microsoft Official CDN (Fido Auto-Link · Win 10 22H2 Home/Pro x64)",
+                            "url":  "fido://-Win 10 -Rel 22H2 -Ed Pro -Lang English -Arch x64",
+                            "speedTag":  "MS Official"
+                        },
+                        {
+                            "name":  "Dự Phòng: Internet Archive Direct (ISO Gốc Win 10 22H2 x64)",
+                            "url":  "archive-item://windows-10-22h2-englishus|\\.iso$",
+                            "speedTag":  "Archive Direct"
+                        }
+                    ],
+        "badgeEn":  "💼 Standard Office Edition: Windows 10 Home / Pro 22H2 (MS Official)",
+        "summaryEn":  "Original untouched Windows 10 Home / Pro 22H2 from Microsoft servers: 100% compatible with Office, accounting software, USB Tokens, anti-cheat games \u0026 Microsoft Store.",
+        "highlightsEn":  [
+                             "Direct download from Microsoft Official CDN (Fido) with Internet Archive mirror",
+                             "Includes Windows 10 Home, Home Single Language, Pro \u0026 Education in one ISO",
+                             "Pair with the built-in Windows Optimizer to clean bloatware automatically"
+                         ]
+    },
+    {
+        "id":  "tiny10-23h2-x64",
+        "badge":  "⚡ Siêu Nhẹ Cực Đại: Chỉ ~3.4 GB ISO · Ăn ~900MB RAM",
+        "badgeColor":  "#22C55E",
+        "title":  "Tiny10 23H2 x64 (NTDEV · Rút Gọn Từ LTSC 2021)",
+        "architecture":  "x64",
+        "size":  "3.40 GB",
+        "language":  "English (US)",
+        "build":  "Tiny10 23H2 (Nền 19044 LTSC 2021)",
+        "fileName":  "tiny10_x64_23h2.iso",
+        "categories":  [
+                           "Bản Quốc Dân",
+                           "Siêu Nhẹ / Tiny",
+                           "Windows 10",
+                           "Máy Yếu / Cũ"
+                       ],
+        "summary":  "Phiên bản Windows 10 siêu rút gọn nổi tiếng nhất thế giới của tác giả NTDEV dựa trên nền LTSC 2021. Chạy mượt trên máy RAM 2GB - 4GB và ổ cứng dung lượng thấp.",
+        "highlights":  [
+                           "Dung lượng ISO chỉ ~3.4 GB, sau cài chỉ chiếm ~6-7 GB ổ cứng",
+                           "Tiêu thụ RAM cực thấp (~850 MB - 1.1 GB khi vào Desktop)",
+                           "Gỡ sạch hoàn toàn Edge rác, Cortana, Telemetry và dịch vụ chạy ngầm không cần thiết",
+                           "Hỗ trợ cập nhật bảo mật cơ bản nhờ Component Store giữ nguyên chuẩn LTSC"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Internet Archive Official (NTDEV Direct ISO)",
+                            "url":  "https://archive.org/download/tiny-10-23-h2/tiny10%20x64%2023h2.iso",
+                            "speedTag":  "Archive Direct"
+                        }
+                    ],
+        "badgeEn":  "⚡ Ultra-Lightweight: Only ~3.4 GB ISO · ~900 MB RAM",
+        "summaryEn":  "World-famous ultra-stripped Windows 10 by NTDEV based on LTSC 2021. Runs smoothly on 2–4 GB RAM PCs and small SSD/HDDs.",
+        "highlightsEn":  [
+                             "Compact ~3.4 GB ISO, uses only ~6–7 GB disk space after install",
+                             "Ultra-low RAM footprint (~850 MB – 1.1 GB on desktop)",
+                             "Removes Edge bloat, Cortana, Telemetry \u0026 unnecessary background services",
+                             "Retains LTSC Component Store for basic security updates"
+                         ]
+    },
+    {
+        "id":  "tiny10-2303-x86",
+        "badge":  "⚡ Máy Cổ Siêu Yếu (RAM 1GB - 2GB · 32-bit)",
+        "badgeColor":  "#EAB308",
+        "title":  "Tiny10 2303 32-bit (NTDEV · Cho PC/Laptop Đời Cổ)",
+        "architecture":  "x86 (32-bit)",
+        "size":  "3.10 GB",
+        "language":  "English (US)",
+        "build":  "Tiny10 2303 x86 (32-bit Lightweight)",
+        "fileName":  "tiny10_2303_x86.iso",
+        "categories":  [
+                           "Siêu Nhẹ / Tiny",
+                           "Windows 10",
+                           "Máy Yếu / Cũ"
+                       ],
+        "summary":  "Bản Win 10 32-bit siêu gọn cho máy tính cổ chỉ có 1GB - 2GB RAM, ổ HDD cơ, máy văn phòng/bán hàng POS cũ.",
+        "highlights":  [
+                           "Chạy ổn định ngay cả trên máy RAM 1GB - 2GB hoặc CPU Core 2 Duo / Pentium / Celeron",
+                           "Chỉ ~3.1 GB tải về, cài cực nhanh",
+                           "Tương thích phần mềm 32-bit, máy in hóa đơn đời cũ"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Internet Archive Official (NTDEV Direct ISO)",
+                            "url":  "https://archive.org/download/tiny-10-NTDEV/tiny10%202303%20x86.iso",
+                            "speedTag":  "Archive Direct"
+                        }
+                    ],
+        "badgeEn":  "⚡ Legacy Low-End PCs (1–2 GB RAM · 32-bit)",
+        "summaryEn":  "Ultra-light 32-bit Windows 10 for legacy PCs with 1–2 GB RAM, mechanical HDDs, and older POS/office terminals.",
+        "highlightsEn":  [
+                             "Runs smoothly on 1–2 GB RAM and Core 2 Duo / Pentium / Celeron CPUs",
+                             "Only ~3.1 GB download, installs rapidly",
+                             "Compatible with legacy 32-bit apps and receipt printers"
+                         ]
+    },
+    {
+        "id":  "tiny11-2311-x64",
+        "badge":  "⚡ Win 11 Siêu Nhẹ: Không Cần TPM · Chỉ ~3.5 GB ISO",
+        "badgeColor":  "#38BDF8",
+        "title":  "Tiny11 2311 x64 (NTDEV · Windows 11 23H2 Siêu Rút Gọn)",
+        "architecture":  "x64",
+        "size":  "3.54 GB",
+        "language":  "English (US)",
+        "build":  "Tiny11 2311 (Windows 11 23H2 Lightweight)",
+        "fileName":  "tiny11_2311_x64.iso",
+        "categories":  [
+                           "Bản Quốc Dân",
+                           "Siêu Nhẹ / Tiny",
+                           "Windows 11",
+                           "Máy Yếu / Cũ"
+                       ],
+        "summary":  "Muốn giao diện Windows 11 đẹp hiện đại nhưng máy yếu (RAM 4GB, không có TPM 2.0)? Tiny11 2311 là lựa chọn số 1 — nhỏ hơn 20% so với bản thường và sạch bóng bloatware.",
+        "highlights":  [
+                           "Không đòi hỏi TPM 2.0, Secure Boot hay CPU đời mới",
+                           "Chỉ cần 2GB - 4GB RAM và ~8GB trống ổ đĩa để chạy mượt Windows 11",
+                           "Giữ lại Microsoft Store \u0026 Windows Terminal, bỏ sạch quảng cáo, Copilot, Teams, Xbox rác",
+                           "Tải trực tiếp từ kho lưu trữ chính thức của NTDEV trên Internet Archive"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Internet Archive Official (NTDEV Direct ISO)",
+                            "url":  "https://archive.org/download/tiny11-2311/tiny11%202311%20x64.iso",
+                            "speedTag":  "Archive Direct"
+                        }
+                    ],
+        "badgeEn":  "⚡ Lightweight Win 11: No TPM Needed · Only ~3.5 GB ISO",
+        "summaryEn":  "Want modern Windows 11 on older hardware (4 GB RAM, no TPM 2.0)? Tiny11 2311 is 20% smaller than stock Win 11 and completely bloat-free.",
+        "highlightsEn":  [
+                             "No TPM 2.0, Secure Boot, or newest CPU required",
+                             "Runs smoothly with just 2–4 GB RAM and ~8 GB free disk space",
+                             "Keeps Microsoft Store \u0026 Windows Terminal; removes ads, Copilot, Teams \u0026 Xbox bloat",
+                             "Direct download from NTDEV official Internet Archive repository"
+                         ]
+    },
+    {
+        "id":  "win10-ltsc-2021-x86",
+        "badge":  "⚡ Win 10 LTSC 32-bit Chính Chủ (RAM 1GB - 2GB)",
+        "badgeColor":  "#EAB308",
+        "title":  "Windows 10 Enterprise LTSC 2021 (32-bit Official)",
+        "architecture":  "x86 (32-bit)",
+        "size":  "3.23 GB",
+        "language":  "English (US)",
+        "build":  "19044.1288 (32-bit Legacy · Official CDN)",
+        "fileName":  "19044.1288.211006-0501.21h2_release_svc_refresh_CLIENT_LTSC_EVAL_x86FRE_en-us.iso",
+        "categories":  [
+                           "Siêu Nhẹ / Tiny",
+                           "Windows 10",
+                           "LTSC / IoT",
+                           "Máy Yếu / Cũ"
+                       ],
+        "summary":  "Bản Win 10 32-bit nguyên gốc chính chủ Microsoft CDN không chỉnh sửa, cực kỳ bền bỉ cho máy RAM \u003c= 2GB.",
+        "highlights":  [
+                           "Tải trực tiếp từ Microsoft Official CDN tốc độ cao",
+                           "Nguyên gốc 100%, không lo xung đột phần mềm hay thiếu file hệ thống"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Microsoft Official CDN (Direct ISO - x86)",
+                            "url":  "https://software-static.download.prss.microsoft.com/dbazure/444969d5-f34g-4e03-ac9d-1f9786c69161/19044.1288.211006-0501.21h2_release_svc_refresh_CLIENT_LTSC_EVAL_x86FRE_en-us.iso",
+                            "speedTag":  "MS Official"
+                        }
+                    ],
+        "badgeEn":  "⚡ Official 32-bit Win 10 LTSC (1–2 GB RAM)",
+        "summaryEn":  "100% untouched official Microsoft CDN 32-bit Windows 10 LTSC — rock-solid stability for PCs with \u003c= 2 GB RAM.",
+        "highlightsEn":  [
+                             "High-speed direct download from Microsoft Official CDN",
+                             "100% untouched original image with zero missing system files"
+                         ]
+    },
+    {
+        "id":  "win11-iot-ltsc-2024-x64",
+        "badge":  "🚀 Siêu Phẩm Win 11 Chính Chủ: Sạch Bloatware · Nhẹ RAM",
+        "badgeColor":  "#38BDF8",
+        "title":  "Windows 11 IoT Enterprise LTSC 2024 (Microsoft Official)",
+        "architecture":  "x64",
+        "size":  "4.79 GB",
+        "language":  "English (US)",
+        "build":  "26100.1742 (24H2 LTSC · Official CDN)",
+        "fileName":  "26100.1742.240906-0331.ge_release_svc_refresh_CLIENT_IOT_LTSC_EVAL_x64FRE_en-us.iso",
+        "categories":  [
+                           "Bản Quốc Dân",
+                           "Siêu Nhẹ / Tiny",
+                           "Windows 11",
+                           "LTSC / IoT"
+                       ],
+        "summary":  "Bản Windows 11 24H2 nguyên gốc sạch nhất từ Microsoft CDN, bỏ hoàn toàn Copilot/Widgets/Bloatware, tối ưu cực tốt cho CPU Intel Gen 12-14 \u0026 Ryzen.",
+        "highlights":  [
+                           "Tải trực tiếp từ máy chủ Microsoft Official CDN tốc độ cực cao",
+                           "Giao diện Windows 11 24H2 hiện đại nhưng nhẹ tương đương Win 10 LTSC",
+                           "Không cài sẵn Copilot, Teams, Widgets hay quảng cáo"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Microsoft Official CDN (Direct ISO - Tốc độ tối đa)",
+                            "url":  "https://software-static.download.prss.microsoft.com/dbazure/998969d5-f34g-4e03-ac9d-1f9786c66749/26100.1742.240906-0331.ge_release_svc_refresh_CLIENT_IOT_LTSC_EVAL_x64FRE_en-us.iso",
+                            "speedTag":  "MS Official"
+                        }
+                    ],
+        "badgeEn":  "🚀 Flagship Official Win 11: Bloat-Free · Low RAM",
+        "summaryEn":  "Cleanest official Windows 11 24H2 from Microsoft CDN — zero Copilot/Widgets/Bloatware, highly optimized for Intel 12th–14th Gen \u0026 AMD Ryzen CPUs.",
+        "highlightsEn":  [
+                             "Direct maximum-speed download from Microsoft Official CDN",
+                             "Modern Windows 11 24H2 UI with Windows 10 LTSC-level lightness",
+                             "No preinstalled Copilot, Teams, Widgets, or ads"
+                         ]
+    },
+    {
+        "id":  "win11-ltsc-2024-x64",
+        "badge":  "👑 Win 11 Enterprise LTSC 2024: Ổn Định \u0026 Bền Bỉ",
+        "badgeColor":  "#F59E0B",
+        "title":  "Windows 11 Enterprise LTSC 2024 (Microsoft Official)",
+        "architecture":  "x64",
+        "size":  "4.80 GB",
+        "language":  "English (US)",
+        "build":  "26100.1742 (24H2 LTSC · Official CDN)",
+        "fileName":  "26100.1742.240906-0331.ge_release_svc_refresh_CLIENT_LTSC_EVAL_x64FRE_en-us.iso",
+        "categories":  [
+                           "Windows 11",
+                           "LTSC / IoT"
+                       ],
+        "summary":  "Bản Windows 11 Enterprise LTSC 2024 chính chủ Microsoft CDN, sạch app rác UWP, ổn định cao cho văn phòng và kỹ thuật.",
+        "highlights":  [
+                           "Link tải trực tiếp chính chủ Microsoft không qua trung gian",
+                           "Không bị ép nâng cấp tính năng, chỉ nhận vá lỗi bảo mật"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Microsoft Official CDN (Direct ISO)",
+                            "url":  "https://software-static.download.prss.microsoft.com/dbazure/888969d5-f34g-4e03-ac9d-1f9786c66749/26100.1742.240906-0331.ge_release_svc_refresh_CLIENT_LTSC_EVAL_x64FRE_en-us.iso",
+                            "speedTag":  "MS Official"
+                        }
+                    ],
+        "badgeEn":  "👑 Win 11 Enterprise LTSC 2024: Stable \u0026 Long-Term",
+        "summaryEn":  "Official Microsoft CDN Windows 11 Enterprise LTSC 2024 — clean of UWP bloatware, built for long-term office \u0026 technician stability.",
+        "highlightsEn":  [
+                             "Direct official Microsoft download with no middleman",
+                             "No forced feature upgrades — security patches only"
+                         ]
+    },
+    {
+        "id":  "win81-pro-x64",
+        "badge":  "⚡ Huyền Thoại Siêu Nhẹ Cho Ổ HDD \u0026 Laptop Cũ",
+        "badgeColor":  "#22C55E",
+        "title":  "Windows 8.1 Home / Pro (Microsoft Official x64)",
+        "architecture":  "x64",
+        "size":  "~4.0 GB",
+        "language":  "English (US)",
+        "build":  "9600 Update 3 (Auto-Resolve via Fido)",
+        "fileName":  "Win8.1_English_x64.iso",
+        "categories":  [
+                           "Siêu Nhẹ / Tiny",
+                           "Máy Yếu / Cũ",
+                           "Win 8.1"
+                       ],
+        "summary":  "Khởi động nhanh như gió trên ổ cứng HDD cơ (không bị lỗi 100% Disk như Win 10 thường), ăn cực ít RAM (~600MB-800MB), cực hợp laptop Intel thế hệ 2-5.",
+        "highlights":  [
+                           "Tự lấy link tải sống chính chủ từ server Microsoft qua Fido",
+                           "Chạy mượt trên máy HDD cũ và RAM 2GB - 4GB",
+                           "Giao diện quen thuộc, độ ổn định rất cao"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Internet Archive Direct (ISO Gốc Microsoft · Win 8.1 x64)",
+                            "url":  "archive-item://win-8.1-english-x-64_20211019|x64\\.iso$",
+                            "speedTag":  "Archive Direct"
+                        },
+                        {
+                            "name":  "Microsoft Live Auto-Link (Fido · Win 8.1 x64)",
+                            "url":  "fido://-Win 8.1 -Rel Latest -Ed Pro -Lang English -Arch x64",
+                            "speedTag":  "Live Fido"
+                        }
+                    ],
+        "badgeEn":  "⚡ Legendary Speed for Mechanical HDDs \u0026 Older Laptops",
+        "summaryEn":  "Blazing-fast boot on mechanical HDDs (avoids Win 10 100% Disk bug), uses only ~600–800 MB RAM — ideal for Intel 2nd–5th Gen laptops.",
+        "highlightsEn":  [
+                             "Auto-resolves live official link from Microsoft via Fido + Archive Direct",
+                             "Runs smoothly on old HDDs and 2–4 GB RAM",
+                             "Familiar interface with rock-solid stability"
+                         ]
+    },
+    {
+        "id":  "win81-pro-x86",
+        "badge":  "⚡ Siêu Nhẹ 32-bit Cho Máy Cổ RAM 1GB - 2GB",
+        "badgeColor":  "#22C55E",
+        "title":  "Windows 8.1 Home / Pro (Microsoft Official 32-bit)",
+        "architecture":  "x86 (32-bit)",
+        "size":  "~3.0 GB",
+        "language":  "English (US)",
+        "build":  "9600 Update 3 32-bit (Archive Direct + Fido)",
+        "fileName":  "Win8.1_English_x32.iso",
+        "categories":  [
+                           "Siêu Nhẹ / Tiny",
+                           "Máy Yếu / Cũ",
+                           "Win 8.1"
+                       ],
+        "summary":  "Bản Windows 8.1 32-bit cực kỳ nhẹ cho máy tính cổ RAM 1GB-2GB, ổ cứng HDD chậm.",
+        "highlights":  [
+                           "Tải trực tiếp không bị chặn IP (Internet Archive Direct ISO gốc Microsoft)",
+                           "Tiêu thụ RAM chỉ ~500MB - 700MB"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Internet Archive Direct (ISO Gốc Microsoft · Win 8.1 32-bit)",
+                            "url":  "archive-item://win-8.1-english-x-64_20211019|x32\\.iso$",
+                            "speedTag":  "Archive Direct"
+                        },
+                        {
+                            "name":  "Microsoft Live Auto-Link (Fido · Win 8.1 x86)",
+                            "url":  "fido://-Win 8.1 -Rel Latest -Ed Pro -Lang English -Arch x86",
+                            "speedTag":  "Live Fido"
+                        }
+                    ],
+        "badgeEn":  "⚡ Ultra-Light 32-bit for Legacy 1–2 GB RAM PCs",
+        "summaryEn":  "Lightweight 32-bit Windows 8.1 for legacy 1–2 GB RAM machines with slow mechanical HDDs.",
+        "highlightsEn":  [
+                             "Direct download without IP blocks (Internet Archive official ISO)",
+                             "Uses only ~500–700 MB RAM"
+                         ]
+    },
+    {
+        "id":  "win7-ult-sp1-x64",
+        "badge":  "🏆 Huyền Thoại Windows 7 SP1 64-bit (MSDN Gốc · 2 Mirror)",
+        "badgeColor":  "#38BDF8",
+        "title":  "Windows 7 Ultimate SP1 (64-bit · MSDN Official)",
+        "architecture":  "x64",
+        "size":  "3.09 GB",
+        "language":  "English (US)",
+        "build":  "7601 SP1 x64 (MSDN Official · DVD U 677332)",
+        "fileName":  "Win7_Ult_SP1_English_x64.iso",
+        "categories":  [
+                           "Win 7",
+                           "Siêu Nhẹ / Tiny",
+                           "Máy Yếu / Cũ"
+                       ],
+        "summary":  "Bản Windows 7 Ultimate SP1 64-bit nguyên gốc MSDN không chỉnh sửa — cực mượt trên máy Intel Gen 2–7, ổ HDD/SATA. Tool tự động dùng WinPE hiện đại để bung file và sinh autounattend chuẩn Win 7 (nhớ tắt Secure Boot trong BIOS).",
+        "highlights":  [
+                           "ISO nguyên gốc MSDN 100%, ăn chỉ ~500MB - 700MB RAM",
+                           "Có sẵn 2 máy chủ Internet Archive Direct (không chặn IP, hỗ trợ tải 8 luồng)",
+                           "Tool tự nhận nhánh Windows 7: dùng WinPE hiện đại (Winre.wim) \u0026 không chép nhầm driver Win 10/11",
+                           "Lưu ý: Cần tắt Secure Boot trong BIOS; máy đời mới NVMe/USB 3.0 nên dùng bản Fully Updated bên dưới"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Internet Archive Direct #1 (HeiDoc · Win 7 Ult SP1 x64)",
+                            "url":  "archive-item://win7-ult-sp1-english|x64\\.iso$",
+                            "speedTag":  "Archive Direct"
+                        },
+                        {
+                            "name":  "Internet Archive Direct #2 (MSDN DVD 677332 · x64)",
+                            "url":  "archive-item://en_windows_7_ultimate_with_sp1_x64_dvd_u_677332_202006|\\.iso$",
+                            "speedTag":  "Archive Direct"
+                        }
+                    ],
+        "badgeEn":  "🏆 Classic Windows 7 SP1 64-bit (Original MSDN · 2 Mirrors)",
+        "summaryEn":  "100% untouched MSDN Windows 7 Ultimate SP1 64-bit — silky smooth on Intel 2nd–7th Gen PCs with SATA/HDD. Tool automatically uses modern WinPE \u0026 Win7-compatible autounattend (disable Secure Boot in BIOS).",
+        "highlightsEn":  [
+                             "100% original MSDN ISO, uses only ~500–700 MB RAM",
+                             "Includes 2 Internet Archive Direct mirrors (8-thread download supported)",
+                             "Tool auto-detects Windows 7 branch and avoids injecting incompatible Win 10/11 drivers",
+                             "Note: Disable Secure Boot in BIOS; newer NVMe/USB 3.0 PCs should use the Fully Updated edition below"
+                         ]
+    },
+    {
+        "id":  "win7-ult-sp1-x86",
+        "badge":  "⚡ Huyền Thoại Windows 7 SP1 32-bit (Máy Cổ RAM 1GB - 2GB)",
+        "badgeColor":  "#22C55E",
+        "title":  "Windows 7 Ultimate SP1 (32-bit · MSDN Official)",
+        "architecture":  "x86 (32-bit)",
+        "size":  "2.39 GB",
+        "language":  "English (US)",
+        "build":  "7601 SP1 x86 (32-bit MSDN Official)",
+        "fileName":  "Win7_Ult_SP1_English_x32.iso",
+        "categories":  [
+                           "Win 7",
+                           "Siêu Nhẹ / Tiny",
+                           "Máy Yếu / Cũ"
+                       ],
+        "summary":  "Bản Windows 7 Ultimate SP1 32-bit siêu nhẹ chỉ 2.39 GB cho máy cổ RAM 1GB–2GB, CPU Core 2 Duo / Pentium / máy kế toán \u0026 máy in đời cũ.",
+        "highlights":  [
+                           "Dung lượng tải siêu gọn chỉ 2.39 GB, cài xong ăn ~400MB RAM",
+                           "Tương thích tối đa phần mềm \u0026 driver máy in / máy POS 32-bit đời cũ",
+                           "Tool tự động xuất autounattend.xml kiến trúc x86 chuẩn Windows 7"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Internet Archive Direct (HeiDoc · Win 7 Ult SP1 32-bit)",
+                            "url":  "archive-item://win7-ult-sp1-english|x32\\.iso$",
+                            "speedTag":  "Archive Direct"
+                        }
+                    ],
+        "badgeEn":  "⚡ Classic Windows 7 SP1 32-bit (Legacy 1–2 GB RAM)",
+        "summaryEn":  "Ultra-compact 2.39 GB 32-bit Windows 7 Ultimate SP1 for legacy 1–2 GB RAM PCs, Core 2 Duo / Pentium, accounting \u0026 legacy printer systems.",
+        "highlightsEn":  [
+                             "Compact 2.39 GB ISO, uses only ~400 MB RAM after install",
+                             "Maximum compatibility with legacy 32-bit apps, POS \u0026 older printers",
+                             "Tool automatically generates x86 Windows 7 autounattend.xml"
+                         ]
+    },
+    {
+        "id":  "win7-ult-sp1-updated-x64",
+        "badge":  "⚡ Windows 7 SP1 Fully Updated 64-bit (Tích Hợp Vá Lỗi \u0026 TLS 1.2)",
+        "badgeColor":  "#F59E0B",
+        "title":  "Windows 7 Ultimate SP1 Fully Updated (64-bit)",
+        "architecture":  "x64",
+        "size":  "4.63 GB",
+        "language":  "English (US)",
+        "build":  "7601 SP1 Fully Updated (x64)",
+        "fileName":  "Windows_7_Ultimate_x64_SP1_Fully_Updated.iso",
+        "categories":  [
+                           "Win 7",
+                           "Máy Yếu / Cũ"
+                       ],
+        "summary":  "Bản Windows 7 Ultimate SP1 64-bit đã tích hợp sẵn gói cập nhật bảo mật, SHA-2 / TLS 1.2 giúp cài trình duyệt \u0026 phần mềm hiện đại dễ dàng hơn bản SP1 2011 gốc.",
+        "highlights":  [
+                           "Đã tích hợp sẵn các gói cập nhật quan trọng cho Windows 7 SP1",
+                           "Tải trực tiếp tốc độ cao từ Internet Archive Direct",
+                           "Nhớ tắt Secure Boot trong BIOS trước khi cài đặt"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Internet Archive Direct (Win 7 Ult SP1 Fully Updated x64)",
+                            "url":  "archive-item://windows-7-ultimate-x-64-sp-1-fully-updated|\\.iso$",
+                            "speedTag":  "Archive Direct"
+                        }
+                    ],
+        "badgeEn":  "⚡ Windows 7 SP1 Fully Updated 64-bit (Patches \u0026 TLS 1.2)",
+        "summaryEn":  "Windows 7 Ultimate SP1 64-bit pre-integrated with security rollups, SHA-2 \u0026 TLS 1.2 — makes installing modern browsers and apps much easier.",
+        "highlightsEn":  [
+                             "Pre-integrated with essential Windows 7 SP1 security updates",
+                             "High-speed direct download from Internet Archive",
+                             "Remember to disable Secure Boot in BIOS before installing"
+                         ]
+    },
+    {
+        "id":  "win7-pro-sp1-x64",
+        "badge":  "💼 Windows 7 Professional SP1 64-bit (MSDN Gốc Văn Phòng)",
+        "badgeColor":  "#60A5FA",
+        "title":  "Windows 7 Professional SP1 (64-bit · MSDN Official)",
+        "architecture":  "x64",
+        "size":  "3.09 GB",
+        "language":  "English (US)",
+        "build":  "7601 SP1 Pro x64 (MSDN DVD 676939)",
+        "fileName":  "en_windows_7_professional_with_sp1_x64_dvd_u_676939.iso",
+        "categories":  [
+                           "Win 7",
+                           "Máy Yếu / Cũ"
+                       ],
+        "summary":  "Bản Windows 7 Professional SP1 64-bit nguyên gốc MSDN dành cho máy văn phòng, doanh nghiệp cũ cần gia nhập Domain hoặc chạy phần mềm chuyên dụng.",
+        "highlights":  [
+                           "Bản MSDN nguyên gốc 100% (DVD U 676939), không mod, ổn định cao",
+                           "Tool tự xử lý nhánh tương thích Windows 7 riêng biệt, an toàn"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Internet Archive Direct (MSDN Win 7 Pro SP1 x64)",
+                            "url":  "archive-item://en_windows_7_professional_with_sp1_x64_dvd_u_676939_201906|\\.iso$",
+                            "speedTag":  "Archive Direct"
+                        }
+                    ],
+        "badgeEn":  "💼 Windows 7 Professional SP1 64-bit (Original MSDN)",
+        "summaryEn":  "Original untouched MSDN Windows 7 Professional SP1 64-bit for legacy office/enterprise machines requiring Domain Join or specialized software.",
+        "highlightsEn":  [
+                             "100% original MSDN image (DVD U 676939), untouched and highly stable",
+                             "Tool automatically handles Windows 7 compatibility branch safely"
+                         ]
+    },
+    {
+        "id":  "win11-retail-latest-x64",
+        "badge":  "☀️ Bản Thương Mại Chính Chủ: Direct Archive + Microsoft Fido",
+        "badgeColor":  "#F97316",
+        "title":  "Windows 11 Home / Pro 24H2 (Retail Official x64)",
+        "architecture":  "x64",
+        "size":  "5.42 GB",
+        "language":  "English (US)",
+        "build":  "24H2 Official Retail (Build 26100)",
+        "fileName":  "Win11_24H2_English_x64.iso",
+        "categories":  [
+                           "Bản Quốc Dân",
+                           "Windows 11"
+                       ],
+        "summary":  "Phiên bản Windows 11 24H2 Retail đầy đủ (Home, Pro, Education). Tải trực tiếp không lo chặn IP kèm tùy chọn lấy bản mới nhất từ Fido Microsoft.",
+        "highlights":  [
+                           "Bản Windows 11 24H2 Retail đầy đủ (Home / Pro / Education — không phải bản dùng thử)",
+                           "Có sẵn máy chủ dự phòng Fido Microsoft Official",
+                           "Tool tự hỗ trợ chọn Bypass TPM 2.0 / Secure Boot \u0026 tạo Local Account không cần mạng"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Internet Archive Direct (ISO Gốc Win 11 24H2 x64 · 5.42 GB)",
+                            "url":  "archive-item://windows-11-24h2-x64|\\.iso$",
+                            "speedTag":  "Archive Direct"
+                        },
+                        {
+                            "name":  "Microsoft Official CDN (Fido · Win 11 Latest x64)",
+                            "url":  "fido://-Win 11 -Rel Latest -Ed Pro -Lang English -Arch x64",
+                            "speedTag":  "MS Official"
+                        }
+                    ],
+        "badgeEn":  "☀️ Official Retail Edition: Direct Archive + Microsoft Fido",
+        "summaryEn":  "Full Windows 11 24H2 Retail image (Home, Pro, Education). Direct download with no IP blocks plus official Microsoft Fido mirror.",
+        "highlightsEn":  [
+                             "Full Windows 11 24H2 Retail (Home / Pro / Education — not Evaluation)",
+                             "Includes official Microsoft Fido backup mirror",
+                             "Tool supports Bypass TPM 2.0 / Secure Boot \u0026 offline Local Account creation"
+                         ]
+    },
+    {
+        "id":  "win10-retail-22h2-x86",
+        "badge":  "💼 Bản Văn Phòng 32-bit: Windows 10 Home / Pro 22H2 (Chính Chủ MS)",
+        "badgeColor":  "#60A5FA",
+        "title":  "Windows 10 Home / Pro 22H2 (Microsoft Official 32-bit)",
+        "architecture":  "x86 (32-bit)",
+        "size":  "~4.0 GB",
+        "language":  "English (US)",
+        "build":  "22H2 Final Retail 32-bit (MS Official + Archive)",
+        "fileName":  "Win10_22H2_English_x32.iso",
+        "categories":  [
+                           "Windows 10",
+                           "Máy Yếu / Cũ"
+                       ],
+        "summary":  "Bản Windows 10 Home / Pro 22H2 32-bit nguyên gốc chính chủ Microsoft dành cho máy RAM \u003c= 4GB hoặc chạy phần mềm kế toán cũ.",
+        "highlights":  [
+                           "Tải trực tiếp từ Microsoft Official CDN (Fido) kèm dự phòng Internet Archive",
+                           "Đầy đủ các phiên bản Home / Pro 32-bit trong cùng 1 file ISO"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Microsoft Official CDN (Fido Auto-Link · Win 10 22H2 Home/Pro x86)",
+                            "url":  "fido://-Win 10 -Rel 22H2 -Ed Pro -Lang English -Arch x86",
+                            "speedTag":  "MS Official"
+                        },
+                        {
+                            "name":  "Dự Phòng: Internet Archive Direct (ISO Gốc Win 10 22H2 32-bit)",
+                            "url":  "archive-item://win-10-22-h-2-english-x-32|\\.iso$",
+                            "speedTag":  "Archive Direct"
+                        }
+                    ],
+        "badgeEn":  "💼 Official 32-bit Office Edition: Windows 10 Home / Pro 22H2",
+        "summaryEn":  "Original untouched Microsoft 32-bit Windows 10 Home / Pro 22H2 for PCs with \u003c= 4 GB RAM or legacy 32-bit accounting software.",
+        "highlightsEn":  [
+                             "Direct download from Microsoft Official CDN (Fido) + Internet Archive mirror",
+                             "Contains all 32-bit Home / Pro editions in one ISO"
+                         ]
+    },
+    {
+        "id":  "win-server-2025-x64",
+        "badge":  "🖥️ Máy Chủ Thế Hệ Mới: Microsoft Official CDN",
+        "badgeColor":  "#A78BFA",
+        "title":  "Windows Server 2025 Standard / Datacenter (Official)",
+        "architecture":  "x64",
+        "size":  "5.60 GB",
+        "language":  "English (US)",
+        "build":  "26100.1742 (Server 2025 · Official CDN)",
+        "fileName":  "26100.1742.240906-0331.ge_release_svc_refresh_SERVER_EVAL_x64FRE_en-us.iso",
+        "categories":  [
+                           "Windows Server"
+                       ],
+        "summary":  "Hệ điều hành máy chủ mới nhất từ Microsoft, hỗ trợ Hotpatching, NVMe tối ưu, SMB over QUIC và hiệu năng ảo hóa Hyper-V vượt trội.",
+        "highlights":  [
+                           "Tải trực tiếp tốc độ cao từ Microsoft Official CDN",
+                           "Chuyển đổi lên bản Retail/Standard chính thức dễ dàng qua DISM /Set-Edition"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Microsoft Official CDN (Direct ISO)",
+                            "url":  "https://software-static.download.prss.microsoft.com/dbazure/888969d5-f34g-4e03-ac9d-1f9786c66749/26100.1742.240906-0331.ge_release_svc_refresh_SERVER_EVAL_x64FRE_en-us.iso",
+                            "speedTag":  "MS Official"
+                        }
+                    ],
+        "badgeEn":  "🖥️ Next-Gen Server OS: Microsoft Official CDN",
+        "summaryEn":  "Microsoft\u0027s latest server OS featuring Hotpatching, optimized NVMe performance, SMB over QUIC, and next-gen Hyper-V virtualization.",
+        "highlightsEn":  [
+                             "High-speed direct download from Microsoft Official CDN",
+                             "Easily convertible to full Standard/Datacenter via DISM /Set-Edition"
+                         ]
+    },
+    {
+        "id":  "win-server-2022-x64",
+        "badge":  "🖥️ Máy Chủ Doanh Nghiệp: Ổn Định 24/7",
+        "badgeColor":  "#A78BFA",
+        "title":  "Windows Server 2022 Standard / Datacenter (Official)",
+        "architecture":  "x64",
+        "size":  "4.95 GB",
+        "language":  "English (US)",
+        "build":  "20348 (Server 2022 · Official CDN)",
+        "fileName":  "SERVER_EVAL_x64FRE_en-us.iso",
+        "categories":  [
+                           "Windows Server"
+                       ],
+        "summary":  "Hệ điều hành máy chủ ổn định cao cho phòng net (Bootrom), máy chủ kế toán MISA/SQL Server, máy chủ File nội bộ.",
+        "highlights":  [
+                           "Tải trực tiếp tốc độ cao từ Microsoft Official CDN",
+                           "Tối ưu hoạt động liên tục 24/7 không rò rỉ bộ nhớ"
+                       ],
+        "mirrors":  [
+                        {
+                            "name":  "Microsoft Official CDN (Direct ISO)",
+                            "url":  "https://software-static.download.prss.microsoft.com/sg/download/888969d5-f34g-4e03-ac9d-1f9786c66749/SERVER_EVAL_x64FRE_en-us.iso",
+                            "speedTag":  "MS Official"
+                        }
+                    ],
+        "badgeEn":  "🖥️ Enterprise Server OS: 24/7 Stability",
+        "summaryEn":  "Rock-solid enterprise server OS for Bootrom gaming cafes, SQL/accounting servers, and internal file servers.",
+        "highlightsEn":  [
+                             "High-speed direct download from Microsoft Official CDN",
+                             "Optimized for 24/7 uptime without memory leaks"
+                         ]
+    }
+]
