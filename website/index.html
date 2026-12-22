@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AllTechnician v1.0.0 — All-in-One Windows Technician Toolkit</title>
+  <meta name="description" content="AllTechnician v1.0.0 — Lightweight Rust Native All-in-One Windows Technician Toolkit (~12 MB standalone .exe, 16 screens, VI/EN, VM & ARM64 compatible)." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2318181B'/%3E%3Cpolygon points='36,12 18,34 32,34 28,52 46,30 32,30' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Minimalist Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 26 26" width="22" height="22">
+            <rect width="26" height="26" rx="7" fill="#18181B" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+            <polygon points="14.5,5.5 8,13.5 13,13.5 11.5,20.5 18,12.5 13,12.5" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-name">AllTechnician</span>
+        <span class="version-pill">v1.0.0</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#highlights" data-i18n="nav_highlights">Nổi bật</a>
+        <a href="#features" data-i18n="nav_features">16 Chức năng</a>
+        <a href="#architecture" data-i18n="nav_arch">Công nghệ</a>
+        <a href="#safety" data-i18n="nav_safety">An toàn</a>
+        <a href="#download" data-i18n="nav_download">Tải xuống</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="icon-btn" type="button" title="Switch Language">VI</button>
+        <button id="themeToggle" class="icon-btn" type="button" title="Switch Theme">Sáng</button>
+        <a class="btn btn-primary btn-sm" href="https://github.com/HoangMon/AllTechnician-Rust/releases/download/v1.0.0/AllTechnician.exe" data-i18n="nav_cta">Tải .exe</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="dot dot-green"></span>
+            <span data-i18n="hero_eyebrow">Rust Native · 1 File .exe Độc Lập · 12.04 MB</span>
+          </div>
+          <h1 data-i18n="hero_title">Bộ Công Cụ Kỹ Thuật Viên Windows Toàn Diện</h1>
+          <p class="hero-sub" data-i18n="hero_sub">
+            Hợp nhất trọn bộ 16 màn hình cài đặt, tối ưu, sao lưu, sửa lỗi và cứu hộ Windows trong một tệp thực thi duy nhất. Không cần .NET Runtime, khởi động tức thì trên PC, Máy Ảo (VM) và Windows ARM64.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="https://github.com/HoangMon/AllTechnician-Rust/releases/download/v1.0.0/AllTechnician.exe" data-i18n="hero_dl">Tải AllTechnician.exe (v1.0.0)</a>
+            <a class="btn btn-secondary" href="https://github.com/HoangMon/AllTechnician-Rust" target="_blank" rel="noopener" data-i18n="hero_github">Xem Mã Nguồn GitHub</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>12.04 MB</strong>
+              <span data-i18n="stat_size">1 file .exe độc lập</span>
+            </div>
+            <div class="stat-item">
+              <strong>16</strong>
+              <span data-i18n="stat_screens">Màn hình chức năng</span>
+            </div>
+            <div class="stat-item">
+              <strong>19 / 44 / 24</strong>
+              <span data-i18n="stat_catalog">ISO · Phần mềm · Sửa lỗi</span>
+            </div>
+            <div class="stat-item">
+              <strong>&lt; 5 ms</strong>
+              <span data-i18n="stat_scan">Quét phần cứng Win32</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live App UI Preview Window -->
+        <div class="hero-preview" aria-label="AllTechnician Interface Preview">
+          <div class="app-window">
+            <div class="app-topbar">
+              <div class="app-brand-mini">
+                <svg viewBox="0 0 26 26" width="18" height="18">
+                  <rect width="26" height="26" rx="6" fill="#18181B" stroke="rgba(255,255,255,0.25)"/>
+                  <polygon points="14.5,5.5 8,13.5 13,13.5 11.5,20.5 18,12.5 13,12.5" fill="#FFFFFF"/>
+                </svg>
+                <span>AllTechnician</span>
+              </div>
+              <div class="status-row">
+                <span class="pill pill-blue">UEFI · GPT · 16 GB RAM</span>
+                <span class="pill pill-green">TPM 2.0 ✓</span>
+                <span class="pill pill-green">BitLocker: Off ✓</span>
+                <span class="pill pill-green">NVMe ✓</span>
+                <span class="pill pill-green pill-strong">DRY-RUN</span>
+              </div>
+            </div>
+            <div class="app-body">
+              <aside class="app-sidebar">
+                <div class="mock-search" data-i18n="mock_search">Tìm chức năng...</div>
+                <div class="mock-nav active" data-i18n="mock_overview">Tổng Quan</div>
+                <div class="mock-sec" data-i18n="group_deploy">CÀI ĐẶT &amp; TRIỂN KHAI</div>
+                <div class="mock-nav">Cài Win 1-Click</div>
+                <div class="mock-nav">Kho ISO &amp; Dán Link</div>
+                <div class="mock-nav">Tối Ưu &amp; Phần Mềm</div>
+                <div class="mock-nav">Office Toolkit</div>
+                <div class="mock-sec" data-i18n="group_hw">PHẦN CỨNG &amp; Ổ ĐĨA</div>
+                <div class="mock-nav">Quét &amp; Cài Driver</div>
+                <div class="mock-nav">Ổ Cứng · RAM &amp; Dọn Rác</div>
+                <div class="mock-nav">Quản Lý BitLocker</div>
+                <div class="mock-sec" data-i18n="group_repair">SỬA LỖI &amp; BẢO TRÌ</div>
+                <div class="mock-nav">Sửa Lỗi Windows (24)</div>
+                <div class="mock-nav">Sao Lưu &amp; Phục Hồi</div>
+              </aside>
+              <div class="app-main">
+                <div class="mock-kpis">
+                  <div class="mock-kpi">
+                    <small>BOOT MODE</small>
+                    <b>UEFI · GPT</b>
+                  </div>
+                  <div class="mock-kpi">
+                    <small>MEMORY &amp; TPM</small>
+                    <b>16.0 GB · TPM 2.0</b>
+                  </div>
+                  <div class="mock-kpi">
+                    <small>STORAGE</small>
+                    <b>NVMe · BitLocker Off</b>
+                  </div>
+                </div>
+                <div class="mock-cards">
+                  <div class="mock-card"><span class="mc-code blue">OS</span><div><b>1-Click Reinstall</b><small>BFOS · WinPE · Bypass TPM</small></div></div>
+                  <div class="mock-card"><span class="mc-code blue">ISO</span><div><b>ISO Catalog (19)</b><small>8-Thread HTTP Range</small></div></div>
+                  <div class="mock-card"><span class="mc-code green">DRV</span><div><b>Driver Manager</b><small>WHQL · INF · MS Catalog</small></div></div>
+                  <div class="mock-card"><span class="mc-code green">BIT</span><div><b>BitLocker Manager</b><small>Enable · Decrypt · Key</small></div></div>
+                  <div class="mock-card"><span class="mc-code amber">FIX</span><div><b>Windows Repair (24)</b><small>Network · Store · SFC</small></div></div>
+                  <div class="mock-card"><span class="mc-code amber">BKP</span><div><b>Backup &amp; Restore</b><small>Robocopy /MT:8 · 8 Folders</small></div></div>
+                </div>
+                <div class="mock-drive">
+                  <div class="mock-drive-head"><span>C: Windows (NTFS)</span><span>58%</span></div>
+                  <div class="mock-bar"><div class="mock-bar-fill" style="width:58%"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Highlights -->
+    <section id="highlights" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="hl_title">Tại Sao Chọn AllTechnician?</h2>
+          <p data-i18n="hl_sub">Được xây dựng lại từ đầu bằng Rust Native nhằm đạt tốc độ tức thì, độ ổn định cao và trải nghiệm tối giản cho kỹ thuật viên.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-tag blue">RUST NATIVE</div>
+            <h3 data-i18n="hl1_t">Độc Lập 1 File .exe (~12 MB)</h3>
+            <p data-i18n="hl1_d">Không cần cài .NET 8 Runtime hay WebView2. Chép vào USB là chạy ngay trên mọi máy Windows 10/11 từ cấu hình yếu đến máy trạm.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag green">VM &amp; ARM64 READY</div>
+            <h3 data-i18n="hl2_t">Chạy Mượt Trên Máy Ảo &amp; ARM64</h3>
+            <p data-i18n="hl2_d">Tự nhận diện VMware, VirtualBox, Hyper-V, Parallels, QEMU &amp; Windows ARM64 với 3 tầng fallback đồ họa (Glow ↔ DX12 → Software) và quét phần cứng &lt; 5ms.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag amber">SAFETY FIRST</div>
+            <h3 data-i18n="hl3_t">An Toàn Tuyệt Đối, Chống Bấm Nhầm</h3>
+            <p data-i18n="hl3_d">Mặc định bật DRY-RUN, có hộp thoại cảnh báo khi bật REAL MODE và trước mọi tác vụ can thiệp ổ đĩa, phân vùng, USB, BitLocker và KMS.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag blue">8-THREAD IDM</div>
+            <h3 data-i18n="hl4_t">Tải ISO 8 Luồng &amp; Thanh Tiến Trình Toàn Cục</h3>
+            <p data-i18n="hl4_d">Hỗ trợ Microsoft CDN (Fido), Internet Archive, Google Drive &amp; dán link trực tiếp. Thanh tiến trình cố định dưới Top Bar giúp theo dõi liên tục ở mọi trang.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag green">PURE-RUST ISO</div>
+            <h3 data-i18n="hl5_t">Đóng Gói Custom ISO Không Cần ADK</h3>
+            <p data-i18n="hl5_d">Tích hợp sẵn bộ ghi ISO 9660 Level 3 (&gt;4 GB) + Joliet + El Torito Dual-Boot BIOS/UEFI viết thuần Rust, không phụ thuộc oscdimg.exe.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag amber">VI / EN · DARK / LIGHT</div>
+            <h3 data-i18n="hl6_t">100% Song Ngữ &amp; Sáng / Tối Tức Thì</h3>
+            <p data-i18n="hl6_d">Chuyển đổi tức thì Tiếng Việt / English (bao gồm toàn bộ 19 ISO, 44 phần mềm, 24 tác vụ sửa lỗi) cùng giao diện Graphite Dark &amp; Alabaster Light.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 16 Features Explorer -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="feat_title">Khám Phá Trọn Bộ 16 Màn Hình Chức Năng</h2>
+          <p data-i18n="feat_sub">Lọc theo nhóm nghiệp vụ hoặc tìm nhanh công cụ — bấm vào bất kỳ thẻ nào để xem chi tiết đầy đủ tính năng.</p>
+        </div>
+
+        <div class="explorer-bar">
+          <div class="tabs" role="tablist">
+            <button class="tab active" data-cat="all" data-i18n="tab_all">Tất cả (16)</button>
+            <button class="tab" data-cat="deploy" data-i18n="tab_deploy">Cài Đặt &amp; Triển Khai (6)</button>
+            <button class="tab" data-cat="hardware" data-i18n="tab_hw">Phần Cứng &amp; Ổ Đĩa (5)</button>
+            <button class="tab" data-cat="repair" data-i18n="tab_repair">Sửa Lỗi &amp; Bảo Trì (5)</button>
+          </div>
+          <input id="featureSearch" class="search-input" type="search" placeholder="Tìm chức năng (VD: BitLocker, ISO, Driver, USB...)" />
+        </div>
+
+        <div id="featureGrid" class="grid-3 feature-grid"></div>
+      </div>
+    </section>
+
+    <!-- Architecture & Tech Stack -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="arch_title">Kiến Trúc &amp; Công Nghệ Lõi</h2>
+          <p data-i18n="arch_sub">Phân tách rõ ràng 4 tầng (config · models · services · ui), hoàn toàn bất đồng bộ với Tokio Runtime giúp giao diện 60–144 FPS không bao giờ đơ.</p>
+        </div>
+        <div class="grid-4">
+          <div class="tech-card">
+            <h4>Rust Edition 2021</h4>
+            <p data-i18n="tech_rust">An toàn bộ nhớ không Garbage Collector, đóng gói 1 binary x64 ~12.04 MB.</p>
+          </div>
+          <div class="tech-card">
+            <h4>eframe / egui 0.31</h4>
+            <p data-i18n="tech_egui">Immediate-Mode GUI mượt 180ms transition, 3 tầng fallback Glow / DX12 / Software.</p>
+          </div>
+          <div class="tech-card">
+            <h4>Tokio + Reqwest</h4>
+            <p data-i18n="tech_tokio">Tải HTTP Range 8 luồng (rustls), chạy nền DISM / Robocopy / PowerShell.</p>
+          </div>
+          <div class="tech-card">
+            <h4>Win32 Native API</h4>
+            <p data-i18n="tech_win32">GlobalMemoryStatusEx, EmptyWorkingSet, GetFirmwareType, IOCTL ổ đĩa &amp; UAC.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safety & Verification -->
+    <section id="safety" class="section section-alt">
+      <div class="container">
+        <div class="safety-box">
+          <div>
+            <div class="card-tag green" data-i18n="safe_badge">ĐÃ KIỂM THỬ TỰ ĐỘNG</div>
+            <h2 data-i18n="safe_title">19 Bài Test Tự Động &amp; 60 Kịch Bản Kiểm Thử</h2>
+            <p data-i18n="safe_desc">
+              Mọi thay đổi đều được xác minh bằng bộ test tự động chạy an toàn ở chế độ read-only / Dry-Run (`cargo test`), bao phủ quét phần cứng, sinh autounattend.xml 3 nhánh Windows, Robocopy, 24 tác vụ sửa lỗi song ngữ và đóng gói ISO 9660/El Torito thuần Rust.
+            </p>
+            <pre class="code-box"><code>cargo test -- --nocapture --test-threads=1
+cargo build --release</code></pre>
+          </div>
+          <div class="safe-list">
+            <div class="safe-item"><span class="dot dot-green"></span><span data-i18n="safe_1">Mặc định bật DRY-RUN, xuất sẵn script kiểm tra vào DryRun_Staging</span></div>
+            <div class="safe-item"><span class="dot dot-green"></span><span data-i18n="safe_2">Popup cảnh báo đỏ trước khi bật REAL MODE &amp; các lệnh xóa/format</span></div>
+            <div class="safe-item"><span class="dot dot-green"></span><span data-i18n="safe_3">Khóa bảo vệ ổ hệ thống C: (>= 35 GB) và chỉ hiện USB Removable</span></div>
+            <div class="safe-item"><span class="dot dot-green"></span><span data-i18n="safe_4">Dữ liệu JSON tự loại bỏ UTF-8 BOM, dễ dàng tùy biến ngoài không cần build lại</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download CTA -->
+    <section id="download" class="section">
+      <div class="container cta-panel">
+        <h2 data-i18n="dl_title">Sẵn Sàng Trải Nghiệm AllTechnician v1.0.0?</h2>
+        <p data-i18n="dl_sub">Tải ngay tệp thực thi độc lập cho Windows 10 / 11 (x64 · tương thích Máy Ảo &amp; ARM64) — hoàn toàn miễn phí theo giấy phép MIT.</p>
+        <div class="hero-cta center">
+          <a class="btn btn-primary" href="https://github.com/HoangMon/AllTechnician-Rust/releases/download/v1.0.0/AllTechnician.exe" data-i18n="dl_btn_exe">Tải AllTechnician.exe (12.04 MB)</a>
+          <a class="btn btn-secondary" href="https://github.com/HoangMon/AllTechnician-Rust/releases/tag/v1.0.0" target="_blank" rel="noopener" data-i18n="dl_btn_rel">Trang GitHub Release v1.0.0</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AllTechnician v1.0.0</strong>
+        <p class="muted" data-i18n="footer_copy">MIT License — Copyright © 2026 Tuấn Minh</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/HoangMon/AllTechnician-Rust" target="_blank" rel="noopener">GitHub: HoangMon</a>
+        <a href="tel:0336259175">Hotline: 0336259175</a>
+        <a href="mailto:Pigger0512@gmail.com">Email: Pigger0512@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Feature Detail Modal -->
+  <div id="featureModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <span id="modalCode" class="mc-code blue">OS</span>
+        <h3 id="modalTitle"></h3>
+        <button id="modalClose" class="icon-btn" type="button" aria-label="Close">✕</button>
+      </div>
+      <p id="modalDesc" class="modal-desc"></p>
+      <ul id="modalBullets" class="modal-bullets"></ul>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
