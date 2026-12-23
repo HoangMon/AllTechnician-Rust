@@ -4,6 +4,7 @@ const I18N = {
   vi: {
     nav_highlights: "Nổi bật",
     nav_features: "16 Chức năng",
+    nav_guides: "Hướng dẫn",
     nav_arch: "Công nghệ",
     nav_safety: "An toàn",
     nav_download: "Tải xuống",
@@ -43,8 +44,12 @@ const I18N = {
     tab_hw: "Phần Cứng & Ổ Đĩa (5)",
     tab_repair: "Sửa Lỗi & Bảo Trì (5)",
     search_ph: "Tìm chức năng (VD: BitLocker, ISO, Driver, USB...)",
+    guide_title: "Hướng Dẫn Sử Dụng Chi Tiết Từng Chức Năng (16/16)",
+    guide_sub: "Chọn bất kỳ chức năng nào bên dưới để xem mô phỏng trực quan từng bước kèm chế độ tự phát giống video hướng dẫn.",
+    guide_play: "▶ Phát hướng dẫn",
+    guide_pause: "⏸ Tạm dừng",
+    modal_guide_btn: "Xem hướng dẫn trực quan →",
     arch_title: "Kiến Trúc & Công Nghệ Lõi",
-    arch_sub: "Phân tách rõ ràng 4 tầng (config · models · services · ui), hoàn toàn bất đồng bộ với Tokio Runtime giúp giao diện 60–144 FPS không bao giờ đơ.",
     tech_rust: "An toàn bộ nhớ không Garbage Collector, đóng gói 1 binary x64 ~12.04 MB.",
     tech_egui: "Immediate-Mode GUI mượt 180ms transition, 3 tầng fallback Glow / DX12 / Software.",
     tech_tokio: "Tải HTTP Range 8 luồng (rustls), chạy nền DISM / Robocopy / PowerShell.",
@@ -67,6 +72,7 @@ const I18N = {
   en: {
     nav_highlights: "Highlights",
     nav_features: "16 Features",
+    nav_guides: "Guides",
     nav_arch: "Tech Stack",
     nav_safety: "Safety",
     nav_download: "Download",
@@ -106,8 +112,12 @@ const I18N = {
     tab_hw: "Hardware & Disk (5)",
     tab_repair: "Repair & Support (5)",
     search_ph: "Search features (e.g. BitLocker, ISO, Driver, USB...)",
+    guide_title: "Interactive Step-by-Step Guides (All 16 Features)",
+    guide_sub: "Select any feature below to view its interactive visual walkthrough and auto-play step demo.",
+    guide_play: "▶ Auto-Play Demo",
+    guide_pause: "⏸ Pause Demo",
+    modal_guide_btn: "Open Visual Guide →",
     arch_title: "Architecture & Core Tech Stack",
-    arch_sub: "Clean 4-layer architecture (config · models · services · ui) powered by Tokio async runtime for silky 60–144 FPS responsiveness.",
     tech_rust: "Memory-safe native performance without GC in a single ~12.04 MB x64 binary.",
     tech_egui: "Immediate-Mode GUI with 180 ms transitions and 3-tier Glow / DX12 / Software fallback.",
     tech_tokio: "8-thread HTTP Range downloader (rustls) & async DISM / Robocopy / PowerShell execution.",
@@ -216,6 +226,94 @@ let currentLang = localStorage.getItem("alltech_lang") || "vi";
 let currentTheme = localStorage.getItem("alltech_theme") || "dark";
 let currentCat = "all";
 let currentQuery = "";
+let activeModalIdx = 0;
+let activeGuideIdx = 0;
+let activeGuideStep = 0;
+let guideTimer = null;
+
+// Dữ liệu hướng dẫn từng bước + mô phỏng màn hình & log trực quan cho cả 16 chức năng
+const GUIDES = [
+  {
+    ui: { vi: ["Kiểm tra 4 thẻ KPI (Boot, RAM, TPM, BitLocker)", "Bấm 'Quét lại' để cập nhật phần cứng tức thì", "Chọn tab nhóm (Cài Đặt / Phần Cứng / Sửa Lỗi)", "Bấm thẻ công cụ hoặc kiểm tra thanh dung lượng ổ đĩa"], en: ["Check 4 KPI tiles (Boot, RAM, TPM, BitLocker)", "Click 'Rescan' to refresh hardware telemetry", "Switch category tabs (Deployment / Hardware / Repair)", "Click any tool card or inspect drive capacity bars"] },
+    logs: ["[Win32] OS: Windows 11 Pro · UEFI / GPT", "[Win32] RAM: 15.6 GB · TPM 2.0 Ready", "[Scan] BitLocker: Off · Storage: Intel RST/VMD", "[OK] Dashboard ready in < 5 ms"],
+    tip: { vi: "Mẹo: Mọi chỉ số trên Top Bar tự cập nhật ở nền, giúp bạn biết ngay máy có bị khóa BitLocker hay thiếu TPM 2.0 trước khi cài Win.", en: "Tip: Top Bar telemetry updates asynchronously so you immediately spot BitLocker locks or missing TPM 2.0 before reinstalling." },
+  },
+  {
+    ui: { vi: ["Bấm 'Chọn File' nạp file .ISO / .WIM / .ESD", "Chọn phiên bản Windows (Pro/Home/LTSC) & Bypass TPM", "Kiểm tra 'Xem trước autounattend.xml' & giữ DRY-RUN", "Bấm 'Chạy Mô Phỏng DRY-RUN' (hoặc bật REAL MODE khi cài thật)"], en: ["Click 'Browse' to load .ISO / .WIM / .ESD", "Pick Windows Edition (Pro/Home/LTSC) & TPM Bypass", "Preview 'autounattend.xml' while in safe DRY-RUN", "Click 'Run Safe DRY-RUN' (or confirm REAL MODE to install)"] },
+    logs: ["[DISM] Detected 6 Windows editions in install.wim", "[XML] Generated autounattend.xml (BypassTPM + LocalUser)", "[BFOS] Prepared DryRun_Staging/Session_2026", "[OK] Ready for WinPE 1-Click deployment"],
+    tip: { vi: "An toàn: Luôn chạy thử ở chế độ DRY-RUN trước để kiểm tra script; khi chuyển sang REAL MODE, app sẽ hiện popup xác nhận đỏ.", en: "Safety: Test in DRY-RUN first to inspect generated scripts; switching to REAL MODE always prompts a red confirmation modal." },
+  },
+  {
+    ui: { vi: ["Chọn chip danh mục (Windows 11, LTSC, Tiny10/11...) hoặc dán URL", "Chọn máy chủ Mirror & bấm 'Kiểm Tra Link (Probe)'", "Bấm 'Tải ISO (8 Luồng IDM)' để tải tốc độ cao", "Theo dõi % liên tục trên thanh Global Download Bar dưới Top Bar"], en: ["Filter by category chip (Win 11, LTSC, Tiny...) or paste URL", "Pick a Mirror and click 'Probe Mirror'", "Click 'Download ISO (8 Threads)' for max speed", "Monitor live % on the persistent Global Download Bar"] },
+    logs: ["[Probe] HTTP 200 OK · Content-Length: 4.79 GB", "[DL] Spawning 8 parallel HTTP Range streams...", "[DL] 64.2% · 48.5 MB/s · ETA 00:36", "[OK] Saved ISO & pre-filled 1-Click Reinstall"],
+    tip: { vi: "Mẹo: Bạn có thể chuyển sang màn hình khác trong lúc tải — thanh tiến trình toàn cục dưới Top Bar vẫn hiển thị và cho phép bấm Hủy bất kỳ lúc nào.", en: "Tip: Feel free to switch to any other screen while downloading — the Global Download Bar stays visible with live speed and Cancel." },
+  },
+  {
+    ui: { vi: ["Tab Tối Ưu: Tick chọn 19 tinh chỉnh mượt máy & tắt quảng cáo", "Bấm 'Xem Script .ps1' hoặc 'Áp Dụng Tối Ưu Ngay'", "Chuyển sang Tab Phần Mềm: tìm & tick chọn trong 44 ứng dụng", "Bấm 'Cài Phần Mềm Đã Chọn' hoặc 'Tải Offline' về USB"], en: ["Optimizer Tab: Select from 19 Windows tweaks", "Click 'Preview .ps1' or 'Apply Selected Tweaks'", "Software Tab: Search & check from 44 bilingual apps", "Click 'Install Selected Apps' or 'Download Offline'"] },
+    logs: ["[Opt] Applying 14 Registry & Privacy tweaks...", "[Sw] Installing Google Chrome, UniKey, WinRAR...", "[Sw] Progress tracked on Global Download Bar", "[OK] All selected tweaks & apps completed!"],
+    tip: { vi: "Mẹo: Bấm 'Mặc Định Chuẩn' để chọn nhanh cấu hình tối ưu an toàn nhất cho máy văn phòng & kỹ thuật.", en: "Tip: Click 'Recommended Preset' to apply the safest balanced optimization profile for office and technician PCs." },
+  },
+  {
+    ui: { vi: ["Chọn bản Office (2024 / 2021 / 365), 64-bit & ngôn ngữ", "Tick 'Chỉ cài Word/Excel/PPT' hoặc kèm Project/Visio", "Bấm 'Tải & Cài Đặt Office Ngay (MS CDN)'", "Dùng 'Kiểm Tra Bản Quyền' hoặc 'QuickRepair' khi gặp lỗi"], en: ["Choose Office edition (2024/2021/365), 64-bit & language", "Check 'Core Apps Only' or include Project/Visio", "Click 'Download & Install Office (MS CDN)'", "Use 'Inspect License' or 'QuickRepair' for maintenance"] },
+    logs: ["[ODT] Generated official Microsoft configuration.xml", "[CDN] Downloading Office Deployment Tool...", "[Install] Deploying Word, Excel, PowerPoint (x64)", "[OK] Office installed cleanly — zero crack traces"],
+    tip: { vi: "Mẹo: Tùy chọn 'Chỉ cài bộ Core' giúp tiết kiệm hơn 2 GB ổ cứng và cài nhanh gấp đôi so với bộ Office đầy đủ.", en: "Tip: Enabling 'Core Apps Only' saves over 2 GB of disk space and installs twice as fast." },
+  },
+  {
+    ui: { vi: ["Chọn file ISO Windows gốc & phiên bản muốn trích xuất", "Chọn đường dẫn lưu file .iso đầu ra & thư mục Driver INF", "Cấu hình tài khoản Local, Bypass Win 11 & script hậu cài đặt", "Bấm 'Bắt Đầu Đóng Gói ISO' (dùng bộ tạo ISO thuần Rust)"], en: ["Pick source Windows .iso & target edition index", "Set output .iso path & optional INF driver folder", "Configure Local Account, Win 11 Bypass & post-install scripts", "Click 'Build Custom ISO' (Pure-Rust ISO9660/El Torito)"] },
+    logs: ["[DISM] Exporting Index 6 (/Compress:max)...", "[DISM] Injecting INF drivers & autounattend.xml...", "[ISO] Pure-Rust Writer: ISO9660 L3 + Joliet + El Torito", "[OK] Bootable BIOS+UEFI Custom ISO created!"],
+    tip: { vi: "Ưu điểm: Bộ tạo ISO thuần Rust hỗ trợ file install.wim > 4 GB và Dual-Boot BIOS+UEFI mà không cần cài Windows ADK.", en: "Advantage: The built-in Pure-Rust ISO writer supports >4 GB install.wim and BIOS+UEFI Dual-Boot with zero ADK dependency." },
+  },
+  {
+    ui: { vi: ["Bấm 'Quét Phần Cứng & Driver' để liệt kê toàn bộ thiết bị PnP", "Tick 'Chỉ hiện thiết bị thiếu/lỗi Driver' để lọc nhanh", "Bấm 'Cài Driver WHQL' hoặc tra cứu trên Microsoft Update Catalog", "Dùng 'Backup Driver (DISM)' trước khi cài lại Windows"], en: ["Click 'Scan Hardware & Drivers' to list all PnP devices", "Check 'Show missing/error only' to isolate issues", "Click 'Install WHQL' or search Microsoft Update Catalog", "Run 'Backup Drivers (DISM)' before reinstalling Windows"] },
+    logs: ["[PnP] Scanned 166 hardware devices", "[Filter] 2 devices missing drivers (PCI / Audio)", "[DISM] Exported 34 third-party INF packages", "[OK] Driver backup & WHQL install complete"],
+    tip: { vi: "Mẹo: Luôn sao lưu Driver bằng DISM ra ổ D: trước khi cài lại Windows cho laptop đời mới (Wi-Fi, Touchpad, Intel VMD).", en: "Tip: Always export third-party INF drivers to D: before reinstalling modern laptops (Wi-Fi, Touchpad, Intel VMD)." },
+  },
+  {
+    ui: { vi: ["Xem dung lượng RAM trực tiếp & bấm 'Giải Phóng RAM' (Win32)", "Chọn mức test (32–512 MB) & bấm 'Test RAM Nhanh'", "Bấm 'Quét Ổ Cứng & RAM' để đọc S.M.A.R.T và từng khe RAM", "Bấm 'Quét Rác Hệ Thống' → tích chọn 7 nhóm rác → 'Dọn Ngay'"], en: ["Monitor RAM live & click 'Purge Standby RAM' (Win32)", "Pick size (32–512 MB) & run 'Quick RAM Test'", "Click 'Scan Disks & RAM' for S.M.A.R.T & DIMM specs", "Click 'Scan System Junk' → pick 7 groups → 'Clean Selected'"] },
+    logs: ["[Win32] Purged 2.1 GB Standby RAM cleanly", "[RAM] 4-pattern test (0x55/0xAA/0xFF/0x00): PASS", "[SMART] NVMe SSD Health: 97% · Temp: 39°C", "[Clean] Freed 4.35 GB across 7 junk categories"],
+    tip: { vi: "An toàn: 7 danh mục dọn rác chỉ xóa file tạm/cache an toàn, tuyệt đối không đụng vào tài liệu cá nhân.", en: "Safe: All 7 cleanup categories strictly target caches and temp files — never touching personal documents." },
+  },
+  {
+    ui: { vi: ["Bấm 'Quét Phân Vùng' để xem danh sách ổ đĩa & dung lượng trống", "Chọn ổ cần thao tác (VD: C: hoặc D:)", "Nhập dung lượng tách (GB) & nhãn ổ mới → bấm 'Tách Ổ Mới'", "Xác nhận trên hộp thoại cảnh báo để thực thi an toàn"], en: ["Click 'Scan Partitions' to inspect volumes & free space", "Select target drive (e.g., C: or D:)", "Enter split size (GB) & new label → click 'Split New Drive'", "Confirm inside the safety modal to execute"] },
+    logs: ["[Disk] Detected C: (237 GB NTFS) · D: (238 GB NTFS)", "[Guard] Enforcing >= 35 GB minimum floor on C:", "[Split] Shrunk C: by 50 GB → Created E: (Data)", "[OK] Partition operation completed safely"],
+    tip: { vi: "Bảo vệ: App tự khóa sàn tối thiểu 35 GB cho ổ C: và luôn hiện cảnh báo đỏ trước khi xóa phân vùng dữ liệu.", en: "Guardrail: Enforces a 35 GB minimum safety floor on C: and always shows a red confirmation modal before deleting volumes." },
+  },
+  {
+    ui: { vi: ["Cắm USB Flash & bấm 'Quét USB' (chỉ hiện ổ USB Removable)", "Chọn chế độ: USB Cài Windows hoặc USB WinPE 2 phân vùng ẩn", "Chọn file ISO Windows (tự cắt install.wim > 4 GB khi dùng FAT32)", "Bấm nút tạo USB & xác nhận trên popup cảnh báo format"], en: ["Plug in USB drive & click 'Scan USB' (Removable only)", "Choose Windows Boot USB or Dual-Partition WinPE", "Select Windows ISO (auto-splits >4 GB WIM on FAT32)", "Click Create USB & confirm the format warning modal"] },
+    logs: ["[USB] Found Disk 2: SanDisk Ultra 32 GB (Removable)", "[Format] Initialized GPT / FAT32 (WIN_BOOT)", "[DISM] Splitting install.wim (5.1 GB) → install.swm", "[OK] Bootable USB ready for UEFI & Legacy!"],
+    tip: { vi: "An toàn: Bộ lọc BusType='USB' đảm bảo không bao giờ hiển thị hoặc format nhầm ổ cứng chứa hệ điều hành.", en: "Safety: Strict BusType='USB' filtering guarantees internal OS disks are never listed or formatted by mistake." },
+  },
+  {
+    ui: { vi: ["Bấm 'Quét Trạng Thái BitLocker' để kiểm tra toàn bộ ổ đĩa", "Nếu ổ đang tắt → bấm 'Bật Mã Hóa BitLocker' (tự sinh Recovery Key)", "Nếu ổ đang bật → bấm 'Tắt & Giải Mã BitLocker' & xác nhận", "Bấm 'Xuất Recovery Key (.txt)' để lưu khóa khôi phục an toàn"], en: ["Click 'Scan BitLocker Status' to inspect all volumes", "If Off → click 'Enable BitLocker' (auto 48-digit key)", "If Encrypted → click 'Decrypt & Disable' & confirm", "Click 'Export Recovery Key (.txt)' to save safely"] },
+    logs: ["[BDE] C: Protection Off · Fully Decrypted (0%)", "[BDE] Enabled BitLocker + 48-digit Recovery Password", "[Key] Saved BitLocker_Key_C.txt to backup folder", "[OK] BitLocker status updated on Top Bar"],
+    tip: { vi: "Quan trọng: Khi bật BitLocker, hãy luôn lưu file Recovery Key (.txt) sang USB hoặc ổ khác để phòng quên mật khẩu.", en: "Important: Whenever enabling BitLocker, always export and store the .txt Recovery Key on a separate drive or USB." },
+  },
+  {
+    ui: { vi: ["Gõ từ khóa vào ô 'Lọc nhanh tác vụ' (VD: mạng, store, 360, sfc)", "Chọn tác vụ cần sửa trong danh sách 24 công cụ kỹ thuật", "Bấm '▶ Chạy' và xác nhận trên hộp thoại an toàn", "Theo dõi kết quả từng dòng lệnh ở bảng Console bên phải"], en: ["Filter 24 tasks by keyword (e.g., network, store, 360, sfc)", "Locate the repair task you need", "Click '▶ Run' and confirm in the prompt", "Watch real-time command output in the right Console"] },
+    logs: ["=== Reset Network & DNS (Winsock/IP) ===", "Resetting Winsock Catalog... OK!", "Successfully flushed the DNS Resolver Cache.", "[OK] Network stack reset completed!"],
+    tip: { vi: "Mẹo: Dùng nút 'Copy' ở góc trên Console để chép nhanh toàn bộ nhật ký sửa lỗi gửi cho khách hàng hoặc lưu hồ sơ.", en: "Tip: Use the 'Copy' button on the Console header to copy full repair logs for service tickets." },
+  },
+  {
+    ui: { vi: ["Kiểm tra dung lượng 8 thư mục người dùng (Desktop, Docs, Zalo...)", "Tích chọn các thư mục cần sao lưu & chọn thư mục đích (VD: D:\\AllTech_Backup)", "Bấm 'Bắt Đầu Sao Lưu Ngay (Robocopy /MT:8)'", "Khi cần khôi phục: chọn thư mục backup → bấm 'Phục Hồi Về Máy Này'"], en: ["Review sizes of 8 user folders (Desktop, Docs, Zalo...)", "Check desired folders & pick destination (e.g., D:\\AllTech_Backup)", "Click 'Start Backup Now (Robocopy /MT:8)'", "To restore: pick backup folder → click 'Restore to This PC'"] },
+    logs: ["[Robocopy /MT:8] Backing up Desktop (1.2 GB)...", "[Robocopy /MT:8] Backing up Documents & Bookmarks...", "[RestorePoint] Created 'AllTechnician Safe Backup'", "[OK] Backup finished with 0 errors!"],
+    tip: { vi: "Tốc độ: Robocopy 8 luồng song song giúp sao lưu hàng chục nghìn file nhỏ nhanh gấp 3–5 lần copy Windows thông thường.", en: "Speed: 8-thread Robocopy copies thousands of small user files 3–5x faster than standard Explorer copy." },
+  },
+  {
+    ui: { vi: ["Bấm 'Quét máy in' để xem danh sách máy in đang cài & Spooler", "Bấm 'Fix 6 Bước Share LAN' để xử lý lỗi 0x0000011b / 0x00000709", "Dùng 'Lưu Credential LAN' hoặc 'Tạo Local Port UNC' nếu cần", "Lọc theo hãng trong kho 41 Driver máy in → bấm 'Tải Hãng'"], en: ["Click 'Scan Printers' to view installed printers & Spooler", "Run '6-Step LAN Share Fix' for 0x0000011b / 0x00000709", "Use 'Save LAN Credentials' or 'Create Local UNC Port'", "Filter 41 official printer drivers → click 'Official Page'"] },
+    logs: ["[Fix] Applied RpcAuthnLevelPrivacyEnabled = 0", "[Fix] Restarted Print Spooler service cleanly", "[LAN] Saved printer credentials & UNC port", "[OK] LAN printer sharing restored!"],
+    tip: { vi: "Mẹo: Có sẵn nút sửa riêng cho máy in quốc dân Canon LBP 2900 / 3000 (CAPT) khi bị treo hàng đợi in.", en: "Tip: Includes a dedicated repair tool for Canon LBP 2900 / 3000 CAPT spooler hangs." },
+  },
+  {
+    ui: { vi: ["Bấm 'Kiểm Tra Bản Quyền & Crack' để quét Windows & BIOS OEM Key", "Xem tình trạng kích hoạt (Licensed) và danh sách dấu vết KMS/Ohook", "Nếu máy có Key OEM trong BIOS → bấm 'Kích Hoạt Bằng Key OEM'", "Nếu phát hiện crack → bấm 'Gỡ Sạch KMS / Crack / Ohook' & xác nhận"], en: ["Click 'Inspect License & Cracks' to scan Windows & BIOS key", "Review activation status & detected KMS/Ohook traces", "If BIOS OEM Key exists → click 'Activate Using OEM Key'", "If crack traces found → click 'Deep Clean KMS / Ohook'"] },
+    logs: ["[BIOS] Found OEM Product Key: XXXXX-XXXXX-3V66T", "[slmgr] Windows 11 Pro · RETAIL · Permanently Activated", "[Scan] KMS / Ohook traces: 0 (Clean)", "[OK] System licensing verified clean!"],
+    tip: { vi: "Mẹo: Rất hữu ích khi bàn giao máy cho doanh nghiệp cần đảm bảo bản quyền sạch không còn dịch vụ KMS chạy ngầm.", en: "Tip: Ideal for enterprise handovers requiring clean, KMS-free Windows & Office activation." },
+  },
+  {
+    ui: { vi: ["Chọn giao diện Tối (Graphite Dark) hoặc Sáng (Alabaster Light)", "Chuyển đổi tức thì ngôn ngữ Tiếng Việt / English (tự lưu JSON)", "Chuyển chế độ DRY-RUN / REAL MODE (có popup cảnh báo an toàn)", "Đổi thư mục tải ISO mặc định & xem thông tin tác giả ở thẻ About"], en: ["Switch between Graphite Dark & Alabaster Light themes", "Toggle Vietnamese / English instantly (auto-saved)", "Toggle DRY-RUN / REAL MODE (with safety confirmation)", "Set default ISO folder & inspect Author/License About card"] },
+    logs: ["[Prefs] Saved Config/ui_prefs.json (Dark, VI/EN)", "[Paths] Default ISO Dir updated", "[About] AllTechnician v1.0.0 · MIT License · Tuấn Minh", "[OK] Settings synchronized across all 16 screens"],
+    tip: { vi: "Mọi cài đặt giao diện, ngôn ngữ và thư mục đều được tự động lưu vào Config/ui_prefs.json ngay khi bạn bấm.", en: "All theme, language, and folder choices persist immediately to Config/ui_prefs.json." },
+  },
+];
 
 const featureGrid = document.getElementById("featureGrid");
 const searchInput = document.getElementById("featureSearch");
@@ -241,6 +339,8 @@ function applyLang() {
   langBtn.textContent = currentLang.toUpperCase();
   themeBtn.textContent = currentTheme === "dark" ? dict.theme_light : dict.theme_dark;
   renderFeatures();
+  renderGuideSidebar();
+  renderGuideStage();
 }
 
 function renderFeatures() {
@@ -270,7 +370,7 @@ function renderFeatures() {
       </div>
       <p>${data.desc}</p>
     `;
-    card.addEventListener("click", () => openModal(f));
+    card.addEventListener("click", () => openModal(f, FEATURES.indexOf(f)));
     featureGrid.appendChild(card);
   });
 }
@@ -281,7 +381,8 @@ const modalTitle = document.getElementById("modalTitle");
 const modalDesc = document.getElementById("modalDesc");
 const modalBullets = document.getElementById("modalBullets");
 
-function openModal(f) {
+function openModal(f, idx) {
+  activeModalIdx = idx >= 0 ? idx : 0;
   const data = f[currentLang];
   modalCode.className = `mc-code ${f.color}`;
   modalCode.textContent = f.code;
@@ -297,7 +398,137 @@ function closeModal() {
 
 document.getElementById("modalClose").addEventListener("click", closeModal);
 document.getElementById("modalBackdrop").addEventListener("click", closeModal);
+document.getElementById("modalJumpGuide").addEventListener("click", () => {
+  closeModal();
+  selectGuide(activeModalIdx, true);
+  document.getElementById("guides").scrollIntoView({ behavior: "smooth" });
+});
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+
+// Interactive Step-by-Step Guide Engine (16/16 features)
+const guideListEl = document.getElementById("guideList");
+const guideCodeEl = document.getElementById("guideCode");
+const guideTitleEl = document.getElementById("guideFeatureTitle");
+const guideSubEl = document.getElementById("guideFeatureSubtitle");
+const guideCanvasEl = document.getElementById("guideVisualCanvas");
+const guideStepsEl = document.getElementById("guideSteps");
+const guideTipEl = document.getElementById("guideTipText");
+const guidePlayBtn = document.getElementById("guidePlayBtn");
+const guideCounterEl = document.getElementById("guideStepCounter");
+const guideProgFill = document.getElementById("guideProgressFill");
+const gvfWinTitle = document.getElementById("gvfWindowTitle");
+
+function stopGuideAutoPlay() {
+  if (guideTimer) {
+    clearInterval(guideTimer);
+    guideTimer = null;
+  }
+  guidePlayBtn.textContent = I18N[currentLang].guide_play;
+}
+
+function startGuideAutoPlay() {
+  stopGuideAutoPlay();
+  guidePlayBtn.textContent = I18N[currentLang].guide_pause;
+  guideTimer = setInterval(() => {
+    activeGuideStep = (activeGuideStep + 1) % 4;
+    renderGuideStage();
+  }, 2200);
+}
+
+function selectGuide(idx, autoPlay = false) {
+  activeGuideIdx = idx;
+  activeGuideStep = 0;
+  renderGuideSidebar();
+  renderGuideStage();
+  if (autoPlay) startGuideAutoPlay();
+  else stopGuideAutoPlay();
+}
+
+function renderGuideSidebar() {
+  guideListEl.innerHTML = "";
+  FEATURES.forEach((f, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `guide-nav-item${idx === activeGuideIdx ? " active" : ""}`;
+    btn.innerHTML = `<span class="mc-code ${f.color}">${f.code}</span><span>${idx + 1}. ${f[currentLang].title}</span>`;
+    btn.addEventListener("click", () => selectGuide(idx, false));
+    guideListEl.appendChild(btn);
+  });
+}
+
+function renderGuideStage() {
+  const f = FEATURES[activeGuideIdx];
+  const g = GUIDES[activeGuideIdx];
+  const fd = f[currentLang];
+  const steps = g.ui[currentLang];
+  const stepPrefix = currentLang === "vi" ? "Bước" : "Step";
+
+  guideCodeEl.className = `mc-code ${f.color}`;
+  guideCodeEl.textContent = f.code;
+  guideTitleEl.textContent = `${activeGuideIdx + 1}. ${fd.title}`;
+  guideSubEl.textContent = fd.desc;
+  gvfWinTitle.textContent = `AllTechnician v1.0.0 — ${fd.title}`;
+  guideCounterEl.textContent = `${activeGuideStep + 1} / ${steps.length}`;
+  guideProgFill.style.width = `${((activeGuideStep + 1) / steps.length) * 100}%`;
+  guidePlayBtn.textContent = guideTimer ? I18N[currentLang].guide_pause : I18N[currentLang].guide_play;
+
+  // Render live visual mock canvas with highlighted current step
+  const leftLabel = currentLang === "vi" ? "Khu vực thao tác trực quan" : "Interactive Control Pane";
+  const rightLabel = currentLang === "vi" ? "Nhật ký thời gian thực (Console)" : "Live Execution Console";
+  guideCanvasEl.innerHTML = `
+    <div class="gvf-pane">
+      <div class="gvf-pane-title">${leftLabel}</div>
+      ${steps
+        .map(
+          (txt, i) => `
+        <div class="gvf-item${i === activeGuideStep ? " focus" : ""}">
+          <span>${txt}</span>
+          <span class="gvf-step-num">${i + 1}</span>
+        </div>`
+        )
+        .join("")}
+    </div>
+    <div class="gvf-terminal">
+      <div>
+        <div class="gvf-term-head">${rightLabel}</div>
+        <div class="gvf-term-lines">
+          ${g.logs
+            .map(
+              (line, i) =>
+                `<div class="gvf-term-line${i <= activeGuideStep ? " active" : ""}">${line}</div>`
+            )
+            .join("")}
+        </div>
+      </div>
+      <div class="gvf-term-line active">● ${stepPrefix} ${activeGuideStep + 1}/${steps.length}</div>
+    </div>
+  `;
+
+  // Render clickable step cards
+  guideStepsEl.innerHTML = "";
+  steps.forEach((txt, i) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `guide-step-card${i === activeGuideStep ? " active" : ""}`;
+    btn.innerHTML = `
+      <span class="gvf-step-num">${i + 1}</span>
+      <div><b>${stepPrefix} ${i + 1}</b><span>${txt}</span></div>
+    `;
+    btn.addEventListener("click", () => {
+      stopGuideAutoPlay();
+      activeGuideStep = i;
+      renderGuideStage();
+    });
+    guideStepsEl.appendChild(btn);
+  });
+
+  guideTipEl.textContent = g.tip[currentLang];
+}
+
+guidePlayBtn.addEventListener("click", () => {
+  if (guideTimer) stopGuideAutoPlay();
+  else startGuideAutoPlay();
+});
 
 document.querySelectorAll(".tab").forEach((btn) => {
   btn.addEventListener("click", () => {
