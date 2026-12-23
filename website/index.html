@@ -26,6 +26,7 @@
       <nav class="nav-links">
         <a href="#highlights" data-i18n="nav_highlights">Nổi bật</a>
         <a href="#features" data-i18n="nav_features">16 Chức năng</a>
+        <a href="#guides" data-i18n="nav_guides">Hướng dẫn</a>
         <a href="#architecture" data-i18n="nav_arch">Công nghệ</a>
         <a href="#safety" data-i18n="nav_safety">An toàn</a>
         <a href="#download" data-i18n="nav_download">Tải xuống</a>
@@ -210,6 +211,56 @@
       </div>
     </section>
 
+    <!-- Interactive Step-by-Step Guides for ALL 16 Features -->
+    <section id="guides" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="guide_title">Hướng Dẫn Sử Dụng Chi Tiết Từng Chức Năng (16/16)</h2>
+          <p data-i18n="guide_sub">Chọn bất kỳ chức năng nào bên dưới để xem mô phỏng trực quan từng bước kèm chế độ tự phát giống video hướng dẫn.</p>
+        </div>
+
+        <div class="guide-shell">
+          <aside id="guideList" class="guide-sidebar" aria-label="Feature Guide Selector"></aside>
+
+          <div class="guide-stage">
+            <div class="guide-stage-head">
+              <div class="guide-title-wrap">
+                <span id="guideCode" class="mc-code blue">HOME</span>
+                <div>
+                  <h3 id="guideFeatureTitle"></h3>
+                  <p id="guideFeatureSubtitle" class="muted"></p>
+                </div>
+              </div>
+              <div class="guide-player-controls">
+                <button id="guidePlayBtn" class="btn btn-primary btn-sm" type="button">▶ Phát hướng dẫn</button>
+                <span id="guideStepCounter" class="version-pill">1 / 4</span>
+              </div>
+            </div>
+
+            <!-- Animated Visual Walkthrough Frame -->
+            <div class="guide-visual-frame">
+              <div class="gvf-chrome">
+                <span class="gvf-dot"></span><span class="gvf-dot"></span><span class="gvf-dot"></span>
+                <span id="gvfWindowTitle" class="gvf-title">AllTechnician v1.0.0</span>
+                <span id="gvfLiveBadge" class="gvf-badge">DEMO</span>
+              </div>
+              <div id="guideVisualCanvas" class="gvf-canvas"></div>
+              <div class="gvf-progress"><div id="guideProgressFill" class="gvf-progress-fill"></div></div>
+            </div>
+
+            <!-- Clickable Numbered Steps -->
+            <div id="guideSteps" class="guide-steps"></div>
+
+            <!-- Technical Safety Tip -->
+            <div id="guideTipBox" class="guide-tip">
+              <span class="dot dot-green"></span>
+              <span id="guideTipText"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Architecture & Tech Stack -->
     <section id="architecture" class="section">
       <div class="container">
@@ -299,6 +350,9 @@ cargo build --release</code></pre>
       </div>
       <p id="modalDesc" class="modal-desc"></p>
       <ul id="modalBullets" class="modal-bullets"></ul>
+      <div class="modal-foot">
+        <button id="modalJumpGuide" class="btn btn-primary btn-sm" type="button" data-i18n="modal_guide_btn">Xem hướng dẫn trực quan →</button>
+      </div>
     </div>
   </div>
 
